@@ -1,0 +1,233 @@
+{
+  "Format": "2.9.0",
+  // Same as IF2R's token: Grandpa's shed has been repaired (SVE event 2554906).
+  "DynamicTokens": [
+    { "Name": "GrandpaShedComplete", "Value": "{{HasSeenEvent: currentPlayer, hostPlayer |contains=2554906}}" }
+  ],
+  "Changes": [
+    /*********
+    ** The farm type
+    *********/
+    // The farm: Immersive Farm 2 Remastered, with its "remove" options (fences, cherry trees, troughs) and light debris
+    // built in, its minecart cave replaced by warp pads, and the standard starting furniture. Its tilesheets come from
+    // the game, SVE and IF2R (loaded by those mods at all times), so this pack only ships the map.
+    {
+      "Action": "Load",
+      "Target": "Maps/benpc.ImmersiveMultiFarm",
+      "FromFile": "assets/ImmersiveMultiFarm.tbin"
+    },
+    // Farm-selection icon (22x20): "IMF".
+    {
+      "Action": "Load",
+      "Target": "Mods/benpc.ImmersiveMultiFarm/Icon",
+      "FromFile": "assets/icon.png"
+    },
+    // Name and description shown when choosing a farm ("Name_Description").
+    {
+      "Action": "EditData",
+      "Target": "Strings/UI",
+      "Entries": {
+        "benpc.ImmersiveMultiFarm": "Immersive Multi Farm_Immersive Farm 2 as your farm, plus Aimon's Mega Four Corners as a second farm of its own, linked by warp pads and the minecarts."
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Data/AdditionalFarms",
+      "Entries": {
+        "benpc.ImmersiveMultiFarm": {
+          "Id": "benpc.ImmersiveMultiFarm",
+          "TooltipStringPath": "Strings/UI:benpc.ImmersiveMultiFarm",
+          "MapName": "benpc.ImmersiveMultiFarm",
+          "IconTexture": "Mods/benpc.ImmersiveMultiFarm/Icon",
+          "SpawnMonstersByDefault": false
+        }
+      }
+    },
+    // First of the mod farms, so it's on the first page of the farm list.
+    {
+      "Action": "EditData",
+      "Target": "Data/AdditionalFarms",
+      "Priority": "Late",
+      "MoveEntries": [ { "ID": "benpc.ImmersiveMultiFarm", "ToPosition": "Top" } ]
+    },
+
+    /*********
+    ** Four Corners Farm: a second farm of its own
+    *********/
+    // Aimon's Mega Four Corners Farm (shrine removed, a mine entrance with its minecart at the top of the tunnel ring,
+    // a blue pad back to the farm). Crops, trees and buildings (Robin) work there; hay is per location in the game,
+    // so its silos are its own. Extra Farmland gives it crows, grass spreading and its own lightning (it picks up
+    // locations marked as farmland); the code part adds weeds and stones, forage and fish, and night monsters.
+    {
+      "Action": "Load",
+      "Target": "Maps/benpc.ImmersiveMultiFarm_FourCorners",
+      "FromFile": "assets/FourCornersFarm.tbin"
+    },
+    {
+      "Action": "EditData",
+      "Target": "Data/Locations",
+      "Entries": {
+        "benpc.ImmersiveMultiFarm_FourCorners": {
+          "DisplayName": "Four Corners Farm",
+          "DefaultArrivalTile": { "X": 101, "Y": 31 },
+          "CanPlantHere": true,
+          "ExcludeFromNpcPathfinding": true,
+          "CreateOnLoad": { "MapPath": "Maps/benpc.ImmersiveMultiFarm_FourCorners" },
+          "CustomFields": { "benpc.ExtraFarmland/Farmland": "true" }
+        }
+      }
+    },
+
+    /*********
+    ** Minecarts
+    *********/
+    // The farm's stop on the minecart network is in the doorway of IF2R's minecart tunnel; Four Corners Farm's is in
+    // the mine entrance at the top of its tunnel ring. "jibb.Farm" is Integrated Minecarts' own farm stop ID, so it
+    // keeps its place in that mod's list (added early so Integrated Minecarts can sort it).
+    {
+      "Action": "EditData",
+      "Target": "Data/Minecarts",
+      "TargetField": [ "Default", "Destinations" ],
+      "Priority": "Early",
+      "Entries": {
+        "jibb.Farm": {
+          "Id": "jibb.Farm",
+          "DisplayName": "{{FarmName}} Farm",
+          "TargetLocation": "Farm",
+          "TargetTile": { "X": 76, "Y": 9 },
+          "TargetDirection": "down"
+        },
+        "benpc.ImmersiveMultiFarm_FourCorners": {
+          "Id": "benpc.ImmersiveMultiFarm_FourCorners",
+          "DisplayName": "Four Corners Farm",
+          "TargetLocation": "benpc.ImmersiveMultiFarm_FourCorners",
+          "TargetTile": { "X": 101, "Y": 31 },
+          "TargetDirection": "down"
+        }
+      },
+      "When": { "FarmType": "benpc.ImmersiveMultiFarm" }
+    },
+    // Integrated Minecarts' "custom farm map" option (on in your config, for whatever farm you play) also adds a farm
+    // stop and cart at its own configured spot. On this farm type, ours wins: the stop is set again after it...
+    {
+      "Action": "EditData",
+      "Target": "Data/Minecarts",
+      "TargetField": [ "Default", "Destinations" ],
+      "Priority": "Late + 100",
+      "Entries": {
+        "jibb.Farm": {
+          "Id": "jibb.Farm",
+          "DisplayName": "{{FarmName}} Farm",
+          "TargetLocation": "Farm",
+          "TargetTile": { "X": 76, "Y": 9 },
+          "TargetDirection": "down"
+        }
+      },
+      "When": { "FarmType": "benpc.ImmersiveMultiFarm" }
+    },
+    // ...and its extra cart is put back to this map's own tiles. Its spot comes from Integrated Minecarts' config
+    // (CustomFarmX 112, CustomFarmY 50, "Cart" style = 1x2 tiles), written out here; update this if that changes.
+    {
+      "Action": "EditMap",
+      "Target": "Maps/benpc.ImmersiveMultiFarm",
+      "FromFile": "assets/ImmersiveMultiFarm.tbin",
+      "FromArea": { "X": 112, "Y": 50, "Width": 1, "Height": 2 },
+      "ToArea": { "X": 112, "Y": 50, "Width": 1, "Height": 2 },
+      "PatchMode": "Replace",
+      "Priority": "Late + 100",
+      "When": { "HasMod": "jibb.minecarts" }
+    },
+    // After Integrated Minecarts has sorted its list, put Four Corners Farm right after the farm.
+    {
+      "Action": "EditData",
+      "Target": "Data/Minecarts",
+      "TargetField": [ "Default", "Destinations" ],
+      "Priority": "Late + 101",
+      "MoveEntries": [ { "ID": "benpc.ImmersiveMultiFarm_FourCorners", "AfterID": "jibb.Farm" } ],
+      "When": { "FarmType": "benpc.ImmersiveMultiFarm" }
+    },
+
+    /*********
+    ** The west farm cave (behind Four Corners Farm's cave door)
+    *********/
+    // The game's farm cave map, its exit leading back out of that door. The code part runs it (mushrooms or fruit bats).
+    {
+      "Action": "Load",
+      "Target": "Maps/benpc.ImmersiveMultiFarm_WestCave",
+      "FromFile": "assets/WestCave.tbin"
+    },
+    {
+      "Action": "EditData",
+      "Target": "Data/Locations",
+      "Entries": {
+        "benpc.ImmersiveMultiFarm_WestCave": {
+          "DisplayName": "West Cave",
+          "DefaultArrivalTile": { "X": 8, "Y": 11 },
+          "ExcludeFromNpcPathfinding": true,
+          "CreateOnLoad": { "MapPath": "Maps/benpc.ImmersiveMultiFarm_WestCave" }
+        }
+      }
+    },
+    // Demetrius's cave event: after the usual question, he asks about the second cave too (same choice, handled by the
+    // code part's "benpc_MultiFarmWestCave" command). Otherwise the game's own text.
+    {
+      "Action": "EditData",
+      "Target": "Data/Events/Farm",
+      "Entries": {
+        "65/m 25000/t 600 1200/H": "continue/64 15/farmer 64 16 2 Demetrius 64 18 0/pause 1500/speak Demetrius \"Hi @! I have some good news for you. A few days ago I made a breakthrough in my research on the local environment.$h#$b#I'll spare you the technical details and get to the point... You know that empty cave you have, over in the cliffs?#$b#Well, I have a way to turn it into something useful... for both of us.#$b#I'd like to set up the cave to attract some local species. That way I can observe them in a more controlled environment. And you can harvest whatever products they produce.#$b#I can either set up the cave to attract mushrooms or fruit bats. The bats will sometimes leave fruit for you to collect.\"/cave/pause 300/speak Demetrius \"I noticed there is a second cave over on Four Corners Farm that would work just as well. What would you like me to do with that one?\"/benpc_MultiFarmWestCave/speak Demetrius \"Alright! I'll go set them both up for you right now! It shouldn't take any time at all.$h#$b#Thanks for letting me do this.\"/end dialogue Demetrius \"I'm excited to see what happens with those caves. Aren't you?#$e#I hope you're pleased with the work I did.\""
+      },
+      "When": { "FarmType": "benpc.ImmersiveMultiFarm" }
+    },
+
+    /*********
+    ** IF2R's standard-farm-only setup, applied for this farm type
+    *********/
+    // Grandpa's shed stays on the farm, as IF2R has it: like SVE does for IF2R on the standard farm, the shed's doors
+    // (ruined and repaired) lead back out to it.
+    {
+      "Action": "EditMap",
+      "Target": "Maps/Custom_GrandpasShed, Maps/Custom_GrandpasShedRuins",
+      "MapProperties": { "Warp": "-20 -20 Farm 145 34" },
+      "MapTiles": [
+        { "Position": { "X": 15, "Y": 17 }, "Layer": "Back", "SetProperties": { "TouchAction": "LoadMap Farm 144 34" } },
+        { "Position": { "X": 16, "Y": 17 }, "Layer": "Back", "SetProperties": { "TouchAction": "LoadMap Farm 145 34" } }
+      ],
+      "Priority": "Late",
+      "When": { "FarmType": "benpc.ImmersiveMultiFarm" }
+    },
+    // Once the shed is repaired (SVE's event), IF2R swaps its shed for the fixed one.
+    {
+      "Action": "EditMap",
+      "Target": "Maps/benpc.ImmersiveMultiFarm",
+      "FromFile": "assets/FarmShedFixed.tbin",
+      "ToArea": { "X": 138, "Y": 23, "Width": 12, "Height": 12 },
+      "When": { "GrandpaShedComplete": true }
+    },
+    // IF2R's edits to the neighbouring maps (copies of its patch files): the bus stop paths its two bus stop exits
+    // lead onto, and the warps back from the Secret Woods. Applied after SVE's own bus stop path patch.
+    {
+      "Action": "EditMap",
+      "Target": "Maps/BusStop",
+      "FromFile": "assets/Neighbours/BusStopShedPathFalse.tmx",
+      "ToArea": { "X": 13, "Y": 23, "Width": 10, "Height": 7 },
+      "Priority": "Late",
+      "When": { "FarmType": "benpc.ImmersiveMultiFarm" }
+    },
+    {
+      "Action": "EditMap",
+      "Target": "Maps/BusStop",
+      "FromFile": "assets/Neighbours/busstoppath_IF2R.tmx",
+      "ToArea": { "X": 20, "Y": 24, "Width": 7, "Height": 6 },
+      "Priority": "Late",
+      "When": { "FarmType": "benpc.ImmersiveMultiFarm" }
+    },
+    {
+      "Action": "EditMap",
+      "Target": "Maps/Woods",
+      "FromFile": "assets/Neighbours/Farm_WoodsWarps.tmx",
+      "ToArea": { "X": 64, "Y": 0, "Width": 8, "Height": 7 },
+      "Priority": "Late",
+      "When": { "FarmType": "benpc.ImmersiveMultiFarm" }
+    }
+  ]
+}

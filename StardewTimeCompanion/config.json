@@ -1,4 +1,5 @@
 {
   "DebuffsKeepTicking": true,
-  "FreezeMonstersWhenAllPaused": true
+  "FreezeMonstersWhenAllPaused": true,
+  "PauseDuringMermaidShow": true
 }
