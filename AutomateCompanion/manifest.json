@@ -1,0 +1,14 @@
+{
+  "Name": "Automate Companion",
+  "Author": "benpc",
+  "Version": "1.0.0",
+  "Description": "Companion to Automate: machine sounds and smoke stay at the machine, crab pots connect across small gaps of water, and farmhands get the overlay (U) away from the farm.",
+  "UniqueID": "benpc.AutomateCompanion",
+  "EntryDll": "AutomateCompanion.dll",
+  "MinimumApiVersion": "4.0.0",
+  "Dependencies": [
+    { "UniqueID": "Pathoschild.Automate" },
+    { "UniqueID": "Digus.ProducerFrameworkMod", "IsRequired": false },
+    { "UniqueID": "spacechase0.GenericModConfigMenu", "IsRequired": false }
+  ]
+}
