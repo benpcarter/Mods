@@ -1,0 +1,28 @@
+{
+  // Robin's line when she sends a helper. Tokens: {{building}}, {{days}}.
+  "send.Ted": "Alright! I'm sending Ted out to your farm. He'll get started on your {{building}} as soon as he gets there. It'll be ready in {{days}}.",
+  "send.Fred": "Fred's on it! He'll head out to your farm and get that {{building}} going. Give him {{days}}.",
+  "send.Ed": "Ed's up today. He's a slow walker, but he's a hard worker. Your {{building}} will be ready in {{days}}.",
+  "send.Ned": "I'll send Ned over. He'll start on your {{building}} once he gets to your farm. {{days}} and you're all set.",
+  "send.Jed": "Jed's turn! He'll walk out to your farm and get your {{building}} started. Should take {{days}}.",
+  "send.Zed": "Zed will take care of you. He's been doing this longer than I have! Your {{building}} will be ready in {{days}}.",
+  "send.Craig": "Oh, I guess it's freakin' Craig today. Good luck farmer.",
+  "send.Ded": "...",
+
+  "days.one": "1 day",
+  "days.many": "{{count}} days",
+  "house": "house upgrade",
+
+  // When you already have a project going. Robin then opens her shop.
+  "busy": "{{helper}} is still out working on your {{building}}. One project at a time, okay? You can still shop, though.",
+
+  // The next time you see Robin after Craig finishes something for you.
+  "craig.complaint": "So... Craig finished your {{building}}.$s#$b#Did he actually do a good job? Be honest. Is everything straight? Any nails sticking out?#$b#Every time I send him out, I get calls. Last month he hung a barn door upside down. Upside down! I didn't even know you could do that.$a#$b#Frickin' Craig.$a#$b#Anyway, if anything looks off, you come tell me and I'll send somebody who is NOT Craig to fix it.$h",
+
+  "config.WalkSpeed": "Walking speed",
+  "config.WalkSpeed.tip": "Tiles a helper walks per 10 in-game minutes on the way to your farm. Lower is slower.",
+  "config.ShowHelpers": "Show helpers",
+  "config.ShowHelpers.tip": "Draw the helpers walking to your farm and working on the building site.",
+  "config.HammerSounds": "Hammer sounds",
+  "config.HammerSounds.tip": "Play hammering sounds while a helper is working near you."
+}

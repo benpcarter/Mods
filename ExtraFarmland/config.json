@@ -32,5 +32,6 @@
   "Lightning": true,
   "AnimalReport": true,
   "VineyardSize": "Original",
-  "GrassSpreadsInExpandedVineyard": false
+  "GrassSpreadsInExpandedVineyard": false,
+  "HayGoesHomeFirst": true
 }
