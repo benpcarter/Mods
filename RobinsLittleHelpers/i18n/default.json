@@ -7,7 +7,34 @@
   "send.Jed": "Jed's turn! He'll walk out to your farm and get your {{building}} started. Should take {{days}}.",
   "send.Zed": "Zed will take care of you. He's been doing this longer than I have! Your {{building}} will be ready in {{days}}.",
   "send.Craig": "Oh, I guess it's freakin' Craig today. Good luck farmer.",
-  "send.Ded": "...",
+  // $3 is Robin's wide-eyed portrait (the closest she has to startled).
+  "send.Ded": "Today you'll have-#$b#OH! DED! I didn't hear you come in! This is Ded, BUT HE'S NOT DEAD! At least that's what Ted insists!$3",
+
+  // What a helper says when you talk to him (one picked at random, split on |). Ded only ever says "...".
+  "talk": "Hey.|Yep.|Mm-hm.|Just working.|...Oh. Hi.|Can't talk. On the clock.|Robin's got me on this one.|Nice day for it, I guess.|Hammer. Nail. Repeat.|Yeah, yeah. It'll get done.",
+
+  // Craig is the opposite of everyone else: super happy, chipper and talkative.
+  "talk.Craig": "I don't know how many purple heart friends you have, but it's at LEAST one.|Hiya! Oh boy, oh boy, you came to see me! Nobody ever comes to see me! Well, except Robin, but she mostly yells.|Did you know a hammer is basically just a really committed rock on a stick? I think about that a lot!|Best. Job. EVER. I get to make stuff AND be outside AND you're here! Triple win!|Robin says measure twice, cut once. I say measure zero times and cut with your heart!|You look GREAT today! Not that you didn't yesterday. You always look great. Okay, bye! Wait, come back! Okay, bye!|Fun fact: I have built eleven things and only four of them fell down! That's a winning record!|If this building could talk, I bet it would say thank you. I'd say you're welcome. We'd be friends.",
+
+  // Ded's moans: when you talk to him, and now and then over his head.
+  "talk.Ded": "euuuggghhhh...|auuuuughhh...|urrrrrrrrrr...",
+
+  // Demetrius, once, the day after you first meet Ded.
+  "demetrius.ded": "I saw one of Robin's workers shuffling past the lab. Ded, I believe she called him.#$b#Pale. Greenish. That slow, dragging gait. And the sounds he makes...$s#$b#It got me thinking. With enough electrical stimulation to the nervous system and some way to halt cellular decay... could you reanimate dead tissue? In theory, the bioelectric potential is still there...#$b#...No. No, that's absurd. The guy must just look extra strange.$h",
+
+  // When the next guy in line is already out on another job (more jobs going than there are helpers).
+  // Robin asks, he answers in his own box, then Robin gives her usual send-off line.
+  // Each is a pool: one line is picked at random each time, split on |.
+  "twin.robin": "Okay, today you'll have... {{helper}}? Wait. Didn't I already send you out on a job?$3|Alright, {{helper}} will- hold on. {{helper}}, I watched you walk out that door this morning.$3|{{helper}}? You're supposed to be on a job right now. How'd you get back here so fast?$3|Says here {{helper}} is already out on a site... and yet, here you are.$3|Hang on. {{helper}}? Did you forget something? Like the job I sent you on?$3",
+  "twin.helper": "I'm his twin brother. {{helper}}.|Common mistake. I'm the other {{helper}}. Twin brother.|That was my twin. I'm {{helper}}. Mom wasn't big on variety.|Nope. Twin. Also {{helper}}. We get that a lot.|You're thinking of my brother {{helper}}. I'm {{helper}}. The handsome one.|Twin. Same name, same hat. Different guy.",
+
+  "twin.robin.Craig": "Great, another one?!$a|Oh no. Oh no no no. There's TWO of you?!$a|Please tell me you're not another Craig.$s|Not again. Which Craig are you?!$a",
+  "twin.Craig": "Nope! I'm his twin brother! Also Craig! Mom really liked the name! Isn't that great?!|Yep! Another Craig! Double the Craig, double the fun!|Twin brother! We're identical, except I'm the fun one! Well, we're both the fun one!|Hi! I'm the OTHER Craig! People say I'm the better one! Mostly I say that!",
+
+  // Ded's twin sneaks up on Robin. She startles, he moans, then she sends him off and tells him to quit sneaking up on people.
+  "twin.robin.Ded": "Today you'll have-AAAH! Ded?! I just sent you out! How did you get behind me?!$3|Okay, next up is-GAH! Ded! Didn't I already send you to a job?!$3|And today you'll be working with- WHOA! Ded?! Weren't you just... leaving?$3",
+  "twin.Ded": "euuughhh... other... Ded... brother...|urrrrrr... twin... auuughhh...|...brother... Ded... euuuggghhhh...",
+  "twin.after.Ded": "His twin. Of course. There are TWO of them.$3#$b#Well, you'll do. Go get started on that {{building}}. Should take {{days}}.#$b#And stop sneaking up on people!$a|Twin brother. Right. Two of them. Wonderful.$3#$b#Okay, head out and start on the {{building}}. {{days}}, tops.#$b#And for the love of Yoba, quit sneaking up on everybody!$a|...So there's another one.$s#$b#Fine. Your {{building}} is waiting, Ded. That's {{days}} of work.#$b#And please, PLEASE, make some noise when you walk into a room. Don't sneak up on anybody!$a",
 
   "days.one": "1 day",
   "days.many": "{{count}} days",
