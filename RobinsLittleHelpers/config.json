@@ -1,7 +1,5 @@
 {
   "WalkSpeed": 5,
   "ShowHelpers": true,
-  "HammerSounds": true,
-  "TestSiloKit": true,
-  "TestMultipleBuilds": false
+  "HammerSounds": true
 }

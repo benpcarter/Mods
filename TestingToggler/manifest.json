@@ -1,0 +1,12 @@
+{
+  "Name": "Testing Toggler",
+  "Author": "benpc",
+  "Version": "1.0.0",
+  "Description": "Testing aids you can switch on and off in the config menu: money, building materials, a Silo kit, fast builds, full energy, sunny weather, minecarts, a stable and horse, starter furniture, clearing a new Immersive Multi Farm, and Robin's multiple-builds override. All off by default.",
+  "UniqueID": "benpc.TestingToggler",
+  "EntryDll": "TestingToggler.dll",
+  "MinimumApiVersion": "4.0.0",
+  "Dependencies": [
+    { "UniqueID": "spacechase0.GenericModConfigMenu", "IsRequired": false }
+  ]
+}

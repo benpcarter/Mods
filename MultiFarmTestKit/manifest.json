@@ -1,9 +1,0 @@
-{
-  "Name": "Multi Farm Test Kit",
-  "Author": "benpc",
-  "Version": "0.1.0",
-  "Description": "Testing aid for Immersive Multi Farm only: clears the farm's and Four Corners Farm's debris, stumps, logs, boulders and trees once, and unlocks the minecarts. Does nothing on any other farm type.",
-  "UniqueID": "benpc.MultiFarmTestKit",
-  "EntryDll": "MultiFarmTestKit.dll",
-  "MinimumApiVersion": "4.0.0"
-}
