@@ -1,0 +1,52 @@
+{
+  "//": "Exact text swaps applied to dialogue, events, mail, festival and string assets after every other mod. Each 'Old' must be long enough to only match the intended line. All current entries come from Stardew Valley Expanded's i18n/default.json.",
+  "Replacements": [
+    { "Source": "Krobus: Marlon.Sewer.03", "Old": "It's time you meet Krobus. They're a shadow person", "New": "It's time you meet Krobus. He's a shadow person" },
+    { "Source": "Krobus: Marlon.Sewer.12", "Old": "I stumbled into them during a mission", "New": "I stumbled into him during a mission" },
+    { "Source": "Krobus: Marlon.Sewer.15", "Old": "notify the Order. They would be taken away.", "New": "notify the Order. He would be taken away." },
+    { "Source": "Krobus: Marlon.Sewer.21", "Old": "You should speak to Krobus. They seem fond of you.", "New": "You should speak to Krobus. He seems fond of you." },
+    { "Source": "Krobus: Marlon.Sewer.21", "Old": "And don't forget, they're to remain a secret.", "New": "And don't forget, he's to remain a secret." },
+    { "Source": "Krobus: Lance12hearts2.14", "Old": "Thank you for introducing me to them.", "New": "Thank you for introducing me to him." },
+
+    { "Source": "Victor: Victor.funLeave.Shearwater.3", "Old": "%You tell Victor they can do it!", "New": "%You tell Victor he can do it!" },
+    { "Source": "Martin: Martin.Spirit.1", "Old": "%You tell Martin they shouldn't cheat the maze.", "New": "%You tell Martin he shouldn't cheat the maze." },
+
+    { "Source": "Nyx: Krobus.10Hearts2.01", "Old": "This is Nyx. They have something important to share with you.$0#$b#I'll be their interpreter!", "New": "This is Nyx. He has something important to share with you.$0#$b#I'll be his interpreter!" },
+    { "Source": "Nyx: Krobus.10Hearts2.06", "Old": "Nyx is a tribe leader. They are over a thousand years old.", "New": "Nyx is a tribe leader. He is over a thousand years old." },
+    { "Source": "Nyx: Krobus.OrderString.02 (special order text)", "Old": "A powerful shadow shaman wants peace. They can use ancient magic to fix \"wrongs\"... I can find want they want at the Crimson Badlands.", "New": "A powerful shadow shaman wants peace. He can use ancient magic to fix \"wrongs\"... I can find what he wants at the Crimson Badlands." },
+
+    { "Source": "Apples: Apples.CharacterDialogue.051", "Old": "%Apples tries to give you more flowers but they have no more to give.", "New": "%Apples tries to give you more flowers but she has no more to give." },
+    { "Source": "Apples: Apples.CharacterDialogue.056", "Old": "%You tell Apples you can play with them.", "New": "%You tell Apples you can play with her." },
+    { "Source": "Apples: Apples.2hearts.13", "Old": "Apples introduced me to more of their plant friends", "New": "Apples introduced me to more of her plant friends" },
+    { "Source": "Apples: Apples.OrderEvent3.16", "Old": "The spirit who wrote this hardly understands their own language.$1#$b#It's like reading the writing of a child...I think they must be young.", "New": "The spirit who wrote this hardly understands her own language.$1#$b#It's like reading the writing of a child...I think she must be young." },
+    { "Source": "Apples: Apples.OrderEvent5.07", "Old": "A Junimo named 'Apples' transformed the vineyard into their home?", "New": "A Junimo named 'Apples' transformed the vineyard into her home?" },
+
+    { "Source": "Morgan: Magnus.Marriage.006", "Old": "They're performing very well in their lessons", "New": "He's performing very well in his lessons" },
+    { "Source": "Morgan: Magnus.Marriage.008", "Old": "Morgan is young. They have tremendous potential, but they need some time to grow into it.", "New": "Morgan is young. He has tremendous potential, but he needs some time to grow into it." },
+    { "Source": "Morgan: Magnus.Marriage.010", "Old": "They mixed up an elixir of healing", "New": "He mixed up an elixir of healing" },
+    { "Source": "Morgan: Magnus.Marriage.011", "Old": "Hopefully they don't make the same mistake they did last time.$0#$b#They spent a week", "New": "Hopefully he doesn't make the same mistake he did last time.$0#$b#He spent a week" },
+    { "Source": "Morgan: Wizard.funReturn.Spring_18", "Old": "They have incredible arcane potential. I just need to guide them.", "New": "He has incredible arcane potential. I just need to guide him." },
+    { "Source": "Morgan: Wizard.funLeave.Fall_7", "Old": "I'm rather proud of them.#$e#They still have much to learn.", "New": "I'm rather proud of him.#$e#He still has much to learn." },
+    { "Source": "Morgan: Wizard.funLeave.Fall_13", "Old": "I hold high hopes for them.", "New": "I hold high hopes for him." },
+    { "Source": "Morgan: Morgan.CharacterDialogue.032", "Old": "%You tell Morgan they can do it!", "New": "%You tell Morgan he can do it!" },
+    { "Source": "Morgan: Morgan.CharacterDialogue.048", "Old": "%You tell Morgan they can do it. They smile at you.", "New": "%You tell Morgan he can do it. He smiles at you." },
+    { "Source": "Morgan: Morgan.CharacterDialogue.053", "Old": "%You explain to Morgan they shouldn't pull a prank on Andy.", "New": "%You explain to Morgan he shouldn't pull a prank on Andy." },
+    { "Source": "Morgan: Morgan.CharacterDialogue.065", "Old": "%You smile to Morgan and they smile back.", "New": "%You smile to Morgan and he smiles back." },
+    { "Source": "Morgan: Morgan.Apprentice.01 / .Married.01 / .Razolyn.01", "Old": "Their name is Morgan.", "New": "His name is Morgan." },
+    { "Source": "Morgan: Morgan.Apprentice.05 / .Married.02", "Old": "Now, I must prepare their reading material.", "New": "Now, I must prepare his reading material." },
+    { "Source": "Morgan: Leo.10heart.13", "Old": "Morgan was showing us some of the magic they're learning from the wizard.", "New": "Morgan was showing us some of the magic he's learning from the wizard." },
+
+    { "Source": "Morgan 4-heart event: Morgan.4hearts.11", "Old": "'His'...?$8", "New": "Funny...?$8" },
+    { "Source": "Morgan 4-heart event: LetMorganWin.07 / CatchMorgan.08", "Old": "Oh. Um.$8#$b#I'm not a boy.$8", "New": "Oh. Um.$8#$b#I don't know if I should.$8" },
+    { "Source": "Morgan 4-heart event: LetMorganWin.08 / CatchMorgan.09", "Old": "But you sound like a boy.$3", "New": "But we're having so much fun!$3" },
+    { "Source": "Morgan 4-heart event: LetMorganWin.10 / CatchMorgan.11", "Old": "I'm sorry. Um. I didn't know you were a girl...$2", "New": "I'm sorry. Um. Did we do something wrong...?$2" },
+    { "Source": "Morgan 4-heart event: LetMorganWin.11 / CatchMorgan.12", "Old": "Oh. I'm not a girl.$9", "New": "Oh. No, it's not you.$9" },
+    { "Source": "Morgan 4-heart event: LetMorganWin.14 / CatchMorgan.15", "Old": "I identify myself differently. I'm not a boy or a girl - I'm just me.$0", "New": "Magnus says I should always be studying. I'm not sure I'm allowed to just have fun with friends.$0" },
+    { "Source": "Morgan 4-heart event: LetMorganWin.15 / CatchMorgan.16 (your answer choices)", "Old": "#People can choose who they want to be.#Morgan identifies themself differently.", "New": "#Everyone needs time to play.#Friends are important too, Morgan." },
+    { "Source": "Morgan 4-heart event: Them.02", "Old": "I think I understand now!$0#$b#You're just being yourself!$1", "New": "I think I understand now!$0#$b#You can study AND be our friend!$1" },
+    { "Source": "Morgan 4-heart event: Them.03", "Old": "That makes sense. I didn't know!$1", "New": "Yeah! We can play after your lessons!$1" },
+    { "Source": "Morgan 4-heart event: Them.05", "Old": "What should we call you then?$0", "New": "So will you play with us again next time?$0" },
+    { "Source": "Morgan 4-heart event: Them.06", "Old": "I prefer 'they' or 'them'.$1", "New": "I'd really like that!$1" },
+    { "Source": "Morgan 4-heart event: Them.10", "Old": "It can be a little awkward explaining to people how I identify myself.$0", "New": "It can be a little hard for me to tell people how I feel.$0" }
+  ]
+}
