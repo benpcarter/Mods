@@ -8,6 +8,9 @@
     { "Source": "Krobus: Marlon.Sewer.21", "Old": "And don't forget, they're to remain a secret.", "New": "And don't forget, he's to remain a secret." },
     { "Source": "Krobus: Lance12hearts2.14", "Old": "Thank you for introducing me to them.", "New": "Thank you for introducing me to him." },
 
+    { "Source": "Kel (vanilla Leah 10-heart event, Data/Events/Forest 54): female-farmer variant after punching Kel", "Old": "Well, he'll make it... but that was pretty violent, @.^She's fine... but that was pretty violent, @.", "New": "Well, he'll make it... but that was pretty violent, @.^Well, he'll make it... but that was pretty violent, @." },
+    { "Source": "Kel (vanilla Leah 10-heart event, choseInternet branch): female-farmer variant", "Old": "Well, he's fine... but that was pretty violent, @.^She's fine... but that was pretty violent, @.", "New": "Well, he's fine... but that was pretty violent, @.^Well, he's fine... but that was pretty violent, @." },
+
     { "Source": "Victor: Victor.funLeave.Shearwater.3", "Old": "%You tell Victor they can do it!", "New": "%You tell Victor he can do it!" },
     { "Source": "Martin: Martin.Spirit.1", "Old": "%You tell Martin they shouldn't cheat the maze.", "New": "%You tell Martin he shouldn't cheat the maze." },
 
