@@ -1,0 +1,104 @@
+{
+  "Changes": [
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Lewis",
+      "Entries": {
+        "Mon": "{{i18n:dialogues.lewis.stage1.Mon}}",
+        "Wed": "{{i18n:dialogues.lewis.stage1.Wed}}"
+      },
+      "When": {
+        "HasSeenEvent": "{{ModId}}_Mayor1",
+        "HasSeenEvent |contains={{ModId}}_Mayor3": false
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Marnie",
+      "Entries": {
+        "Mon": "{{i18n:dialogues.marnie.stage1.Mon}}",
+        "Wed": "{{i18n:dialogues.marnie.stage1.Wed}}"
+      },
+      "When": {
+        "HasSeenEvent": "{{ModId}}_Mayor2",
+        "HasSeenEvent |contains={{ModId}}_Mayor4": false
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Lewis",
+      "Entries": {
+        "Mon": "{{i18n:dialogues.lewis.stage2.Mon}}",
+        "Wed": "{{i18n:dialogues.lewis.stage2.Wed}}",
+        "Fri": "{{i18n:dialogues.lewis.stage2.Fri}}"
+      },
+      "When": {
+        "HasSeenEvent": "{{ModId}}_Mayor3",
+        "HasSeenEvent |contains={{ModId}}_Mayor5": false
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Marnie",
+      "Entries": {
+        "Mon": "{{i18n:dialogues.marnie.stage2.Mon}}",
+        "Wed": "{{i18n:dialogues.marnie.stage2.Wed}}",
+        "Fri": "{{i18n:dialogues.marnie.stage2.Fri}}"
+      },
+      "When": {
+        "HasSeenEvent": "{{ModId}}_Mayor4",
+        "HasSeenEvent |contains={{ModId}}_Mayor5": false
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Lewis",
+      "Entries": {
+        "Mon": "{{i18n:dialogues.lewis.stage3.Mon}}",
+        "Wed": "{{i18n:dialogues.lewis.stage3.Wed}}",
+        "Fri": "{{i18n:dialogues.lewis.stage3.Fri}}"
+      },
+      "When": {
+        "HasSeenEvent": "{{ModId}}_Mayor5",
+        "HasSeenEvent |contains={{ModId}}_MayorWedding": false
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Marnie",
+      "Entries": {
+        "Mon": "{{i18n:dialogues.marnie.stage3.Mon}}",
+        "Wed": "{{i18n:dialogues.marnie.stage3.Wed}}",
+        "Fri": "{{i18n:dialogues.marnie.stage3.Fri}}"
+      },
+      "When": {
+        "HasSeenEvent": "{{ModId}}_Mayor5",
+        "HasSeenEvent |contains={{ModId}}_MayorWedding": false
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Lewis",
+      "Entries": {
+        "Mon": "{{i18n:dialogues.lewis.stage4.Mon}}",
+        "Wed": "{{i18n:dialogues.lewis.stage4.Wed}}",
+        "Fri": "{{i18n:dialogues.lewis.stage4.Fri}}"
+      },
+      "When": {
+        "HasSeenEvent": "{{ModId}}_MayorWedding"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Marnie",
+      "Entries": {
+        "Mon": "{{i18n:dialogues.marnie.stage4.Mon}}",
+        "Wed": "{{i18n:dialogues.marnie.stage4.Wed}}",
+        "Fri": "{{i18n:dialogues.marnie.stage4.Fri}}"
+      },
+      "When": {
+        "HasSeenEvent": "{{ModId}}_MayorWedding"
+      }
+    }
+  ]
+}

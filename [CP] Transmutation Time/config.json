@@ -1,0 +1,21 @@
+{
+  "EnableDeTransmutationRecipes": "true",
+  "EnableTransmutationRecipes": "true",
+  "EnableRadTRecipe": "true",
+  "Item1Amount": "1",
+  "Item2Amount": "3",
+  "Item3Amount": "1",
+  "Item4Amount": "2",
+  "Item5Amount": "1",
+  "Item6Amount": "10",
+  "Item7Amount": "1",
+  "Item8Amount": "15",
+  "Item9Amount": "10",
+  "Item10Amount": "1",
+  "Item11Amount": "15",
+  "Item12Amount": "1",
+  "Item13Amount": "3",
+  "Item14Amount": "1",
+  "Item15Amount": "2",
+  "Item16Amount": "1"
+}

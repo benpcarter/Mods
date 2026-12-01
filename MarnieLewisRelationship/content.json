@@ -1,0 +1,63 @@
+{
+  "Format": "2.7.0",
+  "Changes": [
+    {
+      "Action": "Include",
+      "FromFile": "schedules.json"
+    },
+    {
+      "Action": "Include",
+      "FromFile": "dialogues.json"
+    },
+    {
+      "Action": "EditData",
+      "Target": "Data/Events/ManorHouse",
+      "Entries": {
+        "{{ModId}}_Mayor1/Friendship Lewis 500/Time 1600 1900/!FestivalDay": "continue/8 8/farmer 5 11 0 Lewis 8 8 2/skippable/specificTemporarySprite staticSprite Maps\\springobjects 32 304 16 16 7 8/textAboveHead Lewis \"{{i18n:events.mayor1.1}}\"/pause 650/faceDirection Lewis 3/faceDirection farmer 1/pause 350/emote farmer 8/pause 450/pause 500/speak Lewis \"{{i18n:events.mayor1.2}}\"/speak Lewis \"{{i18n:events.mayor1.3}}\"/speak Lewis \"{{i18n:events.mayor1.4}}\"/speak Lewis \"{{i18n:events.mayor1.5}}\"/speak Lewis \"{{i18n:events.mayor1.6}}\"/speak Lewis \"{{i18n:events.mayor1.7}}\"/globalFade/viewport -1000 -1000/end"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Data/Events/AnimalShop",
+      "Entries": {
+        "{{ModId}}_Mayor2/Friendship Marnie 1000/SawEvent {{ModId}}_Mayor1/Time 1400 1800/!FestivalDay": "continue/11 12/farmer 12 17 0 Marnie 12 7 1 Lewis 13 7 3/skippable/specificTemporarySprite staticSprite Maps\\springobjects 288 0 16 16 10 7/textAboveHead Marnie \"{{i18n:events.mayor2.8}}\"/pause 650/faceDirection Marnie 1/faceDirection Lewis 3/pause 350/emote farmer 8/pause 450/changePortrait Marnie {{Season}}/pause 500/speak Marnie \"{{i18n:events.mayor2.9}}\"/speak Lewis \"{{i18n:events.mayor2.10}}\"/speak Marnie \"{{i18n:events.mayor2.11}}\"/speak Lewis \"{{i18n:events.mayor2.12}}\"/speak Marnie \"{{i18n:events.mayor2.13}}\"/speak Lewis \"{{i18n:events.mayor2.14}}\"/speak Marnie \"{{i18n:events.mayor2.15}}\"/speak Lewis \"{{i18n:events.mayor2.16}}\"/speak Marnie \"{{i18n:events.mayor2.17}}\"/faceDirection Lewis 1/move Lewis 2 0 1/move Lewis 0 4 2/speak Lewis \"{{i18n:events.mayor2.18}}\"/globalFade/viewport -1000 -1000/end"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Data/Events/Saloon",
+      "Entries": {
+        "{{ModId}}_Mayor4/Friendship Marnie 2000/SawEvent {{ModId}}_Mayor3/Time 1800 2200/!FestivalDay": "sadpiano/35 18/farmer 35 21 0 Marnie 32 18 1 Emily 28 19 2 Lewis 10 22 1/skippable/textAboveHead Marnie \"{{i18n:events.mayor4.19}}\"/pause 650/faceDirection Marnie 1/faceDirection Emily 3/faceDirection farmer 0/pause 350/emote farmer 28/pause 450/speak Marnie \"{{i18n:events.mayor4.20}}\"/speak Emily \"{{i18n:events.mayor4.21}}\"/move Lewis 12 0 1/pause 500/faceDirection Lewis 1/faceDirection Marnie 3/speak Lewis \"{{i18n:events.mayor4.22}}\"/speak Marnie \"{{i18n:events.mayor4.23}}\"/speak Lewis \"{{i18n:events.mayor4.24}}\"/speak Marnie \"{{i18n:events.mayor4.25}}\"/speak Lewis \"{{i18n:events.mayor4.26}}\"/speak Marnie \"{{i18n:events.mayor4.27}}\"/move Marnie -8 0 3/pause 700/speak Emily \"{{i18n:events.mayor4.28}}\"/speak Lewis \"{{i18n:events.mayor4.29}}\"/globalFade/viewport -1000 -1000/end"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Data/Events/Town",
+      "Entries": {
+        "{{ModId}}_Mayor3/Friendship Lewis 1500/SawEvent {{ModId}}_Mayor2/Time 1500 1900/!FestivalDay": "continue/46 57/farmer 46 59 0 Lewis 42 57 1/skippable/textAboveHead Lewis \"{{i18n:events.mayor3.30}}\"/pause 650/faceDirection Lewis 2/faceDirection farmer 0/pause 350/emote farmer 28/pause 450/move Lewis 3 0 1/pause 300/speak Lewis \"{{i18n:events.mayor3.31}}\"/speak Lewis \"{{i18n:events.mayor3.32}}\"/speak Lewis \"{{i18n:events.mayor3.33}}\"/speak Lewis \"{{i18n:events.mayor3.34}}\"/speak Lewis \"{{i18n:events.mayor3.35}}\"/speak Lewis \"{{i18n:events.mayor3.36}}\"/speak Lewis \"{{i18n:events.mayor3.37}}\"/globalFade/viewport -1000 -1000/end",
+        "{{ModId}}_Mayor5/Friendship Lewis 2500 Marnie 2500/SawEvent {{ModId}}_Mayor4/Time 1000 1600/Weather sunny/!FestivalDay": "event1/46 57/farmer 46 61 0 Lewis 46 57 1 Marnie 48 57 3 Gus 42 58 1 Emily 43 58 1 Pierre 51 58 3 Caroline 43 60 0 Abigail 44 60 0 Sam 45 60 0 Robin 40 60 0 Demetrius 41 60 0 Evelyn 42 60 0 George 40 61 0 Jodi 41 61 0 Kent 42 61 0/skippable/specificTemporarySprite staticSprite Maps\\springobjects 64 304 16 16 47 57/specificTemporarySprite staticSprite Maps\\springobjects 288 0 16 16 44 57/specificTemporarySprite staticSprite Maps\\springobjects 288 0 16 16 50 57/textAboveHead Emily \"{{i18n:events.mayor5.38}}\"/pause 650/faceDirection Lewis 1/faceDirection Marnie 3/faceDirection Gus 1/faceDirection Emily 1/faceDirection Caroline 0/faceDirection Abigail 0/faceDirection Sam 0/faceDirection Robin 0/faceDirection Demetrius 0/faceDirection Evelyn 0/faceDirection George 0/faceDirection Jodi 0/faceDirection Kent 0/pause 350/emote farmer 32/pause 450/pause 700/speak Lewis \"{{i18n:events.mayor5.39}}\"/speak Lewis \"{{i18n:events.mayor5.40}}\"/speak Lewis \"{{i18n:events.mayor5.41}}\"/speak Marnie \"{{i18n:events.mayor5.42}}\"/speak Lewis \"{{i18n:events.mayor5.43}}\"/speak Lewis \"{{i18n:events.mayor5.44}}\"/speak Lewis \"{{i18n:events.mayor5.45}}\"/speak Lewis \"{{i18n:events.mayor5.46}}\"/speak Lewis \"{{i18n:events.mayor5.47}}\"/speak Marnie \"{{i18n:events.mayor5.48}}\"/speak Marnie \"{{i18n:events.mayor5.49}}\"/speak Lewis \"{{i18n:events.mayor5.50}}\"/speak Gus \"{{i18n:events.mayor5.51}}\"/speak Emily \"{{i18n:events.mayor5.52}}\"/speak Pierre \"{{i18n:events.mayor5.53}}\"/speak Lewis \"{{i18n:events.mayor5.54}}\"/speak Marnie \"{{i18n:events.mayor5.55}}\"/speak Lewis \"{{i18n:events.mayor5.56}}\"/speak Lewis \"{{i18n:events.mayor5.57}}\"/globalFade/viewport -1000 -1000/end",
+        "{{ModId}}_MayorWedding/SawEvent {{ModId}}_Mayor1/SawEvent {{ModId}}_Mayor2/SawEvent {{ModId}}_Mayor3/SawEvent {{ModId}}_Mayor4/SawEvent {{ModId}}_Mayor5/User.SecretsOfPelicanTown_DaysSinceProposal 7/Time 600 1200/Weather sunny/!FestivalDay": "sweet/27 64/farmer 29 69 0 Lewis 27 63 2 Marnie 28 63 2 Governor 27 64 0 Gus 31 65 0 Emily 30 66 0 Pierre 30 65 0 Robin 25 67 0 Shane 32 66 0 Jas 25 68 1 Caroline 23 65 0 Jodi 23 66 0 Kent 24 66 0 Abigail 23 67 0 Sam 24 67 0 Sebastian 23 68 0 Vincent 24 68 0 Clint 33 65 0 Pam 34 65 0 Willy 33 66 0 Linus 34 66 0 Wizard 33 67 0 Evelyn 25 70 0 George 26 70 0 Demetrius 27 70 0 Maru 28 70 0 Harvey 30 70 0 Penny 31 70 0 Alex 32 70 0 Haley 33 70 0 Leah 26 71 0 Elliott 27 71 0/skippable/textAboveHead Jas \"{{i18n:events.mayorwedding.58}}\"/pause 650/faceDirection Lewis 1/faceDirection Marnie 3/faceDirection farmer 0/pause 350/emote farmer 32/pause 450/changeLocation Town/specificTemporarySprite wedding/specificTemporarySprite staticSprite Maps\\springobjects 32 304 16 16 23 63/specificTemporarySprite staticSprite Maps\\springobjects 32 304 16 16 24 63/specificTemporarySprite staticSprite Maps\\springobjects 32 304 16 16 31 63/specificTemporarySprite staticSprite Maps\\springobjects 32 304 16 16 32 63/specificTemporarySprite staticSprite Maps\\springobjects 32 304 16 16 24 69/specificTemporarySprite staticSprite Maps\\springobjects 32 304 16 16 34 69/addLantern 735 23 64 2/addLantern 735 33 64 2/addLantern 735 24 69 2/addLantern 735 33 69 2/viewport 27 64 true/pause 2000/speak Governor \"{{i18n:events.mayorwedding.59}}\"/faceDirection Lewis 1/speak Lewis \"{{i18n:events.mayorwedding.60}}\"/speak Lewis \"{{i18n:events.mayorwedding.61}}\"/speak Lewis \"{{i18n:events.mayorwedding.62}}\"/speak Marnie \"{{i18n:events.mayorwedding.63}}\"/speak Lewis \"{{i18n:events.mayorwedding.64}}\"/speak Governor \"{{i18n:events.mayorwedding.65}}\"/speak Marnie \"{{i18n:events.mayorwedding.66}}\"/speak Lewis \"{{i18n:events.mayorwedding.67}}\"/playSound dwop/specificTemporarySprite wed/emote Lewis 20/emote Marnie 20/emote Gus 20/emote Emily 20/emote Robin 20/emote Jas 20/emote Caroline 20/emote Jodi 20/emote Abigail 20/emote Sam 20/emote Evelyn 20/emote Demetrius 20/emote Maru 20/emote Harvey 20/emote Penny 20/emote Alex 20/emote Haley 20/emote Leah 20/emote Elliott 20/User.MarnieLewisRelationship_Firework 893/pause 900/User.MarnieLewisRelationship_Firework 894/pause 900/User.MarnieLewisRelationship_Firework 895/pause 1200/speak Jas \"{{i18n:events.mayorwedding.68}}\"/speak Shane \"{{i18n:events.mayorwedding.69}}\"/speak Lewis \"{{i18n:events.mayorwedding.70}}\"/viewport move 0 -1 2200/pause 900/globalFade/viewport -1000 -1000/end"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Lewis",
+      "Entries": {
+        "MayorWeddingDone": "{{i18n:dialogues.lewis.post_wedding.MayorWeddingDone}}"
+      },
+      "When": {
+        "HasSeenEvent": "{{ModId}}_MayorWedding"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Marnie",
+      "Entries": {
+        "MayorWeddingDone": "{{i18n:dialogues.marnie.post_wedding.MayorWeddingDone}}"
+      },
+      "When": {
+        "HasSeenEvent": "{{ModId}}_MayorWedding"
+      }
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "Format": "2.7.0",
+  "ConfigSchema": {
+	  	"EnableDeTransmutationRecipes": { "AllowValues": "true, false", "Default": true, "Description": "Toggle De-Transmutation recipes", "Section": "DeTransmutation"},
+		"EnableTransmutationRecipes": { "AllowValues": "true, false", "Default": true, "Description": "Toggle Transmutation recipes", "Section": "Transmutation"},
+		"EnableRadTRecipe":  {"AllowValues": "true, false", "Default": true, "Description": "Enable Radioactive Transmutation Recipe", "Section": "Transmutation"},
+		"Item1Amount": { "Default": "1", "Description": "How many Iron Bars are used to De-Transmute to Copper Bars", "Section": "DeTransmutation"},
+		"Item2Amount": { "Default": "3", "Description": "How many Copper Bars result from the Copper De-Transmutation Recipe", "Section": "DeTransmutation"},
+		"Item3Amount": { "Default": "1", "Description": "How many Gold Bars are used to De-Transmute to Iron Bars", "Section": "DeTransmutation"},
+		"Item4Amount": { "Default": "2", "Description": "How many Iron Bars result from the Iron De-Transmutation Recipe", "Section": "DeTransmutation"},
+		"Item5Amount": { "Default": "1", "Description": "How many Iridium Bars are used to De-Transmute to Gold Bars", "Section": "DeTransmutation"},
+		"Item6Amount": { "Default": "10", "Description": "How many Gold Bars result from the Gold De-Transmutation Recipe", "Section": "DeTransmutation"},
+		"Item7Amount": { "Default": "1", "Description": "How many Radioactive Bars are used to De-Transmute to Iridium Bars", "Section": "DeTransmutation"},
+		"Item8Amount": { "Default": "15", "Description": "How many Iridium Bars result from the Iridium De-Transmutation Recipe", "Section": "DeTransmutation"},
+		"Item9Amount": { "Default": "10", "Description": "How many Gold Bars are used to Transmute to Iridium Bars", "Section": "Transmutation"},
+		"Item10Amount": { "Default": "1", "Description": "How many Iridium Bars result from the Iridium Transmutation Recipe", "Section": "Transmutation"},
+		"Item11Amount": { "Default": "15", "Description": "How many Iridium Bars are used to Transmute to Radioactive Bars", "Section": "Transmutation"},
+		"Item12Amount": { "Default": "1", "Description": "How many Radioactive Bars result from the Radioactive Transmutation Recipe", "Section": "Transmutation"},
+		"Item13Amount": { "Default": "3", "Description": "How many Copper Bars are used to Transmute to Iron Bars", "Section": "Transmutation"},
+		"Item14Amount": { "Default": "1", "Description": "How many Iron Bars result from the Iron Transmutation Recipe", "Section": "Transmutation"},
+		"Item15Amount": { "Default": "2", "Description": "How many Iron Bars are used to Transmute to Gold Bars", "Section": "Transmutation"},
+		"Item16Amount": { "Default": "1", "Description": "How many Gold Bars result from the Gold Transmutation Recipe", "Section": "Transmutation"},
+	},
+  "Changes": [
+    {
+      "Action": "EditData",
+      "Target": "Data/CraftingRecipes",
+	  "When": {
+		  "EnableDeTransmutationRecipes": true,
+	  },
+      "Entries": {
+        "Copper Bar": "335 {{Item1Amount}}/Home/334 {{Item2Amount}}/false/Mining 4",
+        "Iron Bar": "336 {{Item3Amount}}/Home/335 {{Item4Amount}}/false/Mining 7",
+        "Gold Bar": "337 {{Item5Amount}}/Home/336 {{Item6Amount}}/false/Mining 9",
+        "Transmute (Ir)": "910 {{Item7Amount}}/Home/337 {{Item8Amount}}/false/Mining 10",
+      }
+     },
+	 {
+      "Action": "EditData",
+      "Target": "Data/CraftingRecipes",
+	   "When": {
+		  "EnableTransmutationRecipes": true,
+	  },
+      "Entries": {
+        "Iridium Bar": "336 {{Item9Amount}}/Home/337 {{Item10Amount}}/false/Mining 9",
+        "Transmute (Fe)": "334 {{Item13Amount}}/Home/335 {{Item14Amount}}/false/Mining 4",
+        "Transmute (Au)": "335 {{Item15Amount}}/Home/336 {{Item16Amount}}/false/Mining 9",
+      }
+     },
+	 {
+      "Action": "EditData",
+      "Target": "Data/CraftingRecipes",
+	   "When": {
+		  "EnableTransmutationRecipes": true,
+		  "EnableRadTRecipe": true,
+	  },
+      "Entries": {
+        "Transmute (Ra)": "337 {{Item11Amount}}/Home/910 {{Item12Amount}}/false/Mining 10",
+      }
+     },
+	]
+   }

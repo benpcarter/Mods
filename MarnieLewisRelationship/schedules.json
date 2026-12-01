@@ -1,0 +1,71 @@
+{
+  "Changes": [
+    {
+      "Action": "EditData",
+      "Target": "Characters/schedules/Lewis",
+      "Entries": {
+        "spring_Sun": "800 ManorHouse 8 5 0/1000 Town 62 88 0/1200 Town 31 57 2 \"Strings\\schedules\\Lewis:MLR_walk\"/1600 ManorHouse 7 5 0/2000 ManorHouse 3 6 0/2200 ManorHouse 22 4 1 lewis_sleep",
+        "summer_Sun": "800 ManorHouse 8 5 0/1000 Town 62 88 0/1200 Beach 22 24 2 \"Strings\\schedules\\Lewis:MLR_walk\"/1600 ManorHouse 7 5 0/2000 ManorHouse 3 6 0/2200 ManorHouse 22 4 1 lewis_sleep",
+        "fall_Sun": "800 ManorHouse 8 5 0/1000 Town 62 88 0/1200 Forest 84 40 2 \"Strings\\schedules\\Lewis:MLR_walk\"/1600 ManorHouse 7 5 0/2000 ManorHouse 3 6 0/2200 ManorHouse 22 4 1 lewis_sleep",
+        "winter_Sun": "800 ManorHouse 8 5 0/1000 Town 62 88 0/1200 Saloon 11 22 2 \"Strings\\schedules\\Lewis:MLR_walk\"/1600 ManorHouse 7 5 0/2000 ManorHouse 3 6 0/2200 ManorHouse 22 4 1 lewis_sleep"
+      },
+      "When": {
+        "HasSeenEvent": "{{ModId}}_MayorWedding"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/schedules/Marnie",
+      "Entries": {
+        "spring_Sun": "830 AnimalShop 17 5 0/1000 AnimalShop 12 14 2/1200 Town 32 57 2 \"Strings\\schedules\\Marnie:MLR_walk\"/1600 ManorHouse 8 5 0 \"Strings\\schedules\\Marnie:MLR_home\"/2030 AnimalShop 12 5 3 marnie_sleep",
+        "summer_Sun": "830 AnimalShop 17 5 0/1000 AnimalShop 12 14 2/1200 Beach 23 24 2 \"Strings\\schedules\\Marnie:MLR_walk\"/1600 ManorHouse 8 5 0 \"Strings\\schedules\\Marnie:MLR_home\"/2030 AnimalShop 12 5 3 marnie_sleep",
+        "fall_Sun": "830 AnimalShop 17 5 0/1000 AnimalShop 12 14 2/1200 Forest 85 40 2 \"Strings\\schedules\\Marnie:MLR_walk\"/1600 ManorHouse 8 5 0 \"Strings\\schedules\\Marnie:MLR_home\"/2030 AnimalShop 12 5 3 marnie_sleep",
+        "winter_Sun": "830 AnimalShop 17 5 0/1000 AnimalShop 12 14 2/1200 Saloon 12 22 2 \"Strings\\schedules\\Marnie:MLR_walk\"/1600 ManorHouse 8 5 0 \"Strings\\schedules\\Marnie:MLR_home\"/2030 AnimalShop 12 5 3 marnie_sleep",
+        "Tue": "830 AnimalShop 17 5 0/900 AnimalShop 12 14 2/1300 ManorHouse 7 5 0 \"Strings\\schedules\\Marnie:MLR_visit\"/1900 AnimalShop 17 8 1/2100 AnimalShop 12 5 3 marnie_sleep"
+      },
+      "When": {
+        "HasSeenEvent": "{{ModId}}_MayorWedding"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Strings/schedules/Lewis",
+      "Entries": {
+        "MLR_walk": "{{i18n:schedules.lewis.MLR_walk}}"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Strings/schedules/Marnie",
+      "Entries": {
+        "MLR_walk": "{{i18n:schedules.marnie.MLR_walk}}",
+        "MLR_home": "{{i18n:schedules.marnie.MLR_home}}",
+        "MLR_visit": "{{i18n:schedules.marnie.MLR_visit}}"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Lewis",
+      "Entries": {
+        "Sun": "{{i18n:dialogues.lewis.schedule.Sun}}",
+        "Tue": "{{i18n:dialogues.lewis.schedule.Tue}}",
+        "Marriage_Marnie_1": "{{i18n:dialogues.lewis.schedule.Marriage_Marnie_1}}"
+      },
+      "When": {
+        "HasSeenEvent": "{{ModId}}_MayorWedding"
+      }
+    },
+    {
+      "Action": "EditData",
+      "Target": "Characters/Dialogue/Marnie",
+      "Entries": {
+        "Sun": "{{i18n:dialogues.marnie.schedule.Sun}}",
+        "Tue": "{{i18n:dialogues.marnie.schedule.Tue}}",
+        "Marriage_Lewis_1": "{{i18n:dialogues.marnie.schedule.Marriage_Lewis_1}}"
+      },
+      "When": {
+        "HasSeenEvent": "{{ModId}}_MayorWedding"
+      }
+    }
+  ]
+}

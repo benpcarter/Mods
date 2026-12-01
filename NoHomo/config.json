@@ -1,0 +1,10 @@
+{
+  "BlockSameGenderDating": true,
+  "BlockSameGenderMarriage": true,
+  "BlockSameGenderFlowerDance": true,
+  "KelAlwaysMale": true,
+  "SetGenders": {
+    "Morgan": "Male",
+    "Apples": "Female"
+  }
+}

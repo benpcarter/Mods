@@ -1,0 +1,9 @@
+{
+  "Name": "Марни и Льюис — логика событий",
+  "Author": "User and Codex",
+  "Version": "1.0.0",
+  "Description": "Надёжно отсчитывает семь дней между предложением Льюиса и свадьбой с Марни.",
+  "UniqueID": "User.MarnieLewisRelationship.Framework",
+  "EntryDll": "MarnieLewisRelationship.Framework.dll",
+  "MinimumApiVersion": "4.1.10"
+}
