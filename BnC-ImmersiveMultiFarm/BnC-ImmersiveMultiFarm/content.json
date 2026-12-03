@@ -55,7 +55,8 @@
     ** Four Corners Farm: a second farm of its own
     *********/
     // Aimon's Mega Four Corners Farm (shrine removed, a mine entrance with its minecart at the top of the tunnel ring,
-    // a blue pad back to the farm). Crops, trees and buildings (Robin) work there; hay is per location in the game,
+    // a blue pad to the warp cave). Crops, trees and buildings work there (always active, so it's in Robin's build
+    // menu and its crops and animals update while no one is there); hay is per location in the game,
     // so its silos are its own. Extra Farmland gives it crows, grass spreading and its own lightning (it picks up
     // locations marked as farmland); the code part adds weeds and stones, forage and fish, and night monsters.
     {
@@ -72,7 +73,7 @@
           "DefaultArrivalTile": { "X": 101, "Y": 31 },
           "CanPlantHere": true,
           "ExcludeFromNpcPathfinding": true,
-          "CreateOnLoad": { "MapPath": "Maps/BnC-ImmersiveMultiFarm_FourCorners" },
+          "CreateOnLoad": { "MapPath": "Maps/BnC-ImmersiveMultiFarm_FourCorners", "AlwaysActive": true },
           "CustomFields": { "BnC-ExtraFarmland/Farmland": "true" }
         }
       }
@@ -81,7 +82,8 @@
     /*********
     ** Minecarts
     *********/
-    // The farm's stop on the minecart network is in the doorway of IF2R's minecart tunnel; Four Corners Farm's is in
+    // The farm's stop on the minecart network is in a mine tunnel of its own beside IF2R's minecart tunnel (IF2R's
+    // tunnel itself leads into the warp cave); Four Corners Farm's is in
     // the mine entrance at the top of its tunnel ring. "jibb.Farm" is Integrated Minecarts' own farm stop ID, so it
     // keeps its place in that mod's list (added early so Integrated Minecarts can sort it).
     {
@@ -94,7 +96,7 @@
           "Id": "jibb.Farm",
           "DisplayName": "{{FarmName}} Farm",
           "TargetLocation": "Farm",
-          "TargetTile": { "X": 76, "Y": 9 },
+          "TargetTile": { "X": 73, "Y": 8 },
           "TargetDirection": "down"
         },
         "BnC-ImmersiveMultiFarm_FourCorners": {
@@ -119,7 +121,7 @@
           "Id": "jibb.Farm",
           "DisplayName": "{{FarmName}} Farm",
           "TargetLocation": "Farm",
-          "TargetTile": { "X": 76, "Y": 9 },
+          "TargetTile": { "X": 73, "Y": 8 },
           "TargetDirection": "down"
         }
       },
@@ -145,6 +147,54 @@
       "Priority": "Late + 101",
       "MoveEntries": [ { "ID": "BnC-ImmersiveMultiFarm_FourCorners", "AfterID": "jibb.Farm" } ],
       "When": { "FarmType": "BnC-ImmersiveMultiFarm" }
+    },
+
+    /*********
+    ** The warp cave (through IF2R's minecart tunnel on the farm)
+    *********/
+    // The game's farm cave made larger, with eight warp pads in a circle: blue to Four Corners Farm, dark green to
+    // Grampleton Fields (beside its east minecart), and six white ones with no warp yet. The exit leads back out of
+    // IF2R's minecart tunnel.
+    {
+      "Action": "Load",
+      "Target": "Maps/BnC-ImmersiveMultiFarm_WarpCave",
+      "FromFile": "assets/WarpCave.tbin"
+    },
+    {
+      "Action": "EditData",
+      "Target": "Data/Locations",
+      "Entries": {
+        "BnC-ImmersiveMultiFarm_WarpCave": {
+          "DisplayName": "Warp Cave",
+          "DefaultArrivalTile": { "X": 16, "Y": 18 },
+          "ExcludeFromNpcPathfinding": true,
+          "CreateOnLoad": { "MapPath": "Maps/BnC-ImmersiveMultiFarm_WarpCave" }
+        }
+      }
+    },
+
+    /*********
+    ** Grampleton Fields
+    *********/
+    // A dark green pad just left of where riders arrive at its east minecart (by the hill with the tower), back to the
+    // warp cave. Only the changed tiles are in the patch, laid over the map.
+    {
+      "Action": "EditMap",
+      "Target": "Maps/Custom_GrampletonFields",
+      "FromFile": "assets/Grampleton_CavePad.tbin",
+      "PatchMode": "Overlay",
+      "Priority": "Late",
+      "When": { "FarmType": "BnC-ImmersiveMultiFarm", "HasMod": "flashshifter.GrampletonFields" }
+    },
+    // Warp grid: a hub of white pads (3 rows of 3, minus the top right) below and right of the hill with the tower; each
+    // leads to one of a 3x3 grid of pads spread over the fields (minus the top right, near the hub), and back. Any farm type (it only makes the fields quicker to cross).
+    {
+      "Action": "EditMap",
+      "Target": "Maps/Custom_GrampletonFields",
+      "FromFile": "assets/Grampleton_WarpGrid.tbin",
+      "PatchMode": "Overlay",
+      "Priority": "Late",
+      "When": { "HasMod": "flashshifter.GrampletonFields" }
     },
 
     /*********
