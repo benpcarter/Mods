@@ -33,5 +33,6 @@
   "AnimalReport": true,
   "VineyardSize": "Original",
   "GrassSpreadsInExpandedVineyard": false,
-  "HayGoesHomeFirst": true
+  "HayGoesHomeFirst": true,
+  "BarnsUseLocalSilosOnly": true
 }
