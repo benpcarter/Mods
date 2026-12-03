@@ -1,0 +1,12 @@
+{
+  "Name": "BnC-No Homo",
+  "Author": "BnC",
+  "Version": "1.0.0",
+  "Description": "Family-friendly tweaks: fixes they/them for Krobus, Victor, Martin, Nyx, Apples and Morgan (Morgan is a boy, Apples a girl), rewrites Morgan's 4-heart identity scene, and stops same-gender dating, proposals and flower dance invites. Text swaps are in assets/replacements.json; options in config.json.",
+  "UniqueID": "BnC-NoHomo",
+  "EntryDll": "BnC-NoHomo.dll",
+  "MinimumApiVersion": "4.0.0",
+  "Dependencies": [
+    { "UniqueID": "FlashShifter.StardewValleyExpandedCP", "IsRequired": false }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "Name": "BnC-It's Stardew Time Companion",
+  "Author": "BnC",
+  "Version": "1.1.0",
+  "Description": "While another player pauses time, bad buffs keep running out. While every player is paused, monsters freeze. The Night Market mermaid show counts as a cutscene.",
+  "UniqueID": "BnC-ItsStardewTimeCompanion",
+  "EntryDll": "BnC-ItsStardewTimeCompanion.dll",
+  "MinimumApiVersion": "4.0.0",
+  "Dependencies": [
+    { "UniqueID": "Cabbose.Sage.TimeMaster.ItsStardewTime", "IsRequired": true },
+    { "UniqueID": "spacechase0.GenericModConfigMenu", "IsRequired": false }
+  ]
+}

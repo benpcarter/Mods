@@ -1,0 +1,9 @@
+{
+  "Name": "BnC-Dead Crop Fiber",
+  "Author": "BnC",
+  "Version": "1.2.0",
+  "Description": "Cutting a dead crop with a scythe or weapon drops fiber, in fields and garden pots.",
+  "UniqueID": "BnC-DeadCropFiber",
+  "EntryDll": "BnC-DeadCropFiber.dll",
+  "MinimumApiVersion": "4.0.0"
+}

@@ -1,0 +1,12 @@
+{
+  "Name": "BnC-Clear View",
+  "Author": "BnC",
+  "Version": "1.2.0",
+  "Description": "Map overlays, bushes, furniture and anything else drawn over your character goes see-through.",
+  "UniqueID": "BnC-ClearView",
+  "EntryDll": "BnC-ClearView.dll",
+  "MinimumApiVersion": "4.0.0",
+  "Dependencies": [
+    { "UniqueID": "spacechase0.GenericModConfigMenu", "IsRequired": false }
+  ]
+}

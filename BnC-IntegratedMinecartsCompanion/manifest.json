@@ -1,0 +1,12 @@
+{
+  "Name": "BnC-Integrated Minecarts Companion",
+  "Author": "BnC",
+  "Version": "1.1.0",
+  "Description": "Companion to Integrated Minecarts: adds a Beach stop to its minecart network, with a cart in the top-left woods at 27,2 on the normal beach and the Night Market beach. Also marks the Squid Fest area with a pebble border and stops things being built there.",
+  "UniqueID": "BnC-IntegratedMinecartsCompanion",
+  "MinimumApiVersion": "4.0.0",
+  "ContentPackFor": { "UniqueID": "Pathoschild.ContentPatcher" },
+  "Dependencies": [
+    { "UniqueID": "jibb.minecarts", "IsRequired": true }
+  ]
+}

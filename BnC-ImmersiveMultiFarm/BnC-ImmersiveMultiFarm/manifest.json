@@ -1,0 +1,40 @@
+{
+  "Name": "BnC-Immersive Multi Farm",
+  "Author": "BnC",
+  "Version": "0.3.0",
+  "Description": "A new farm type: Immersive Farm 2 Remastered as the farm, plus Aimon's Mega Four Corners Farm as a second farm of its own (Four Corners Farm), linked by warp pads and the minecarts. Map part; needs its code part (the [SMAPI] folder beside it).",
+  "UniqueID": "BnC-ImmersiveMultiFarm",
+  "ContentPackFor": {
+    "UniqueID": "Pathoschild.ContentPatcher"
+  },
+  "Dependencies": [
+    {
+      "UniqueID": "BnC-ImmersiveMultiFarmCode",
+      "IsRequired": true
+    },
+    {
+      "UniqueID": "flashshifter.immersivefarm2remastered",
+      "IsRequired": true
+    },
+    {
+      "UniqueID": "Aimon111.MegaFourCornersFarm",
+      "IsRequired": true
+    },
+    {
+      "UniqueID": "FlashShifter.StardewValleyExpandedCP",
+      "IsRequired": true
+    },
+    {
+      "UniqueID": "alvadea.tilesheet",
+      "IsRequired": true
+    },
+    {
+      "UniqueID": "DaisyNiko.Tilesheets",
+      "IsRequired": true
+    },
+    {
+      "UniqueID": "BnC-ExtraFarmland",
+      "IsRequired": false
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "Name": "BnC-Robin's Little Helpers",
+  "Author": "BnC",
+  "Version": "1.0.0",
+  "Description": "Robin sends a hard-hat helper to build for you, so each player can have one building going at a time and Robin keeps running her shop.",
+  "UniqueID": "BnC-RobinsLittleHelpers",
+  "EntryDll": "BnC-RobinsLittleHelpers.dll",
+  "MinimumApiVersion": "4.0.0",
+  "Dependencies": [
+    { "UniqueID": "spacechase0.GenericModConfigMenu", "IsRequired": false },
+    { "UniqueID": "BnC-TestingToggler", "IsRequired": false }
+  ]
+}

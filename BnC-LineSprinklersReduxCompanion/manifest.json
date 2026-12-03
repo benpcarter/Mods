@@ -1,0 +1,12 @@
+{
+  "Name": "BnC-Line Sprinklers Redux Companion",
+  "Author": "BnC",
+  "Version": "2.0.0",
+  "Description": "Companion to Line Sprinklers Redux: upgrade recipes (line to quality line at Farming 6, quality line to iridium line at Farming 9), recipes to turn line sprinklers back into regular ones, and a fix for its Recycling Machine output. Replaces [CP] Upgrade Line Sprinklers and [CP] Line Sprinklers Revert.",
+  "UniqueID": "BnC-LineSprinklersReduxCompanion",
+  "MinimumApiVersion": "4.0.0",
+  "ContentPackFor": { "UniqueID": "Pathoschild.ContentPatcher" },
+  "Dependencies": [
+    { "UniqueID": "rtrox.LineSprinklersRedux", "IsRequired": true }
+  ]
+}

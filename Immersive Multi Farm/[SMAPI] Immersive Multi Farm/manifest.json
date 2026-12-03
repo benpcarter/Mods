@@ -1,9 +1,0 @@
-{
-  "Name": "Immersive Multi Farm (code)",
-  "Author": "benpc",
-  "Version": "0.3.0",
-  "Description": "Code part of Immersive Multi Farm: Four Corners Farm runs as a farm of its own (weeds and stones, forage, fish, night monsters), each farm's cave (Demetrius asks the first player who lives on that farm), and your horse following you through warp pads. Only active on the Immersive Multi Farm farm type.",
-  "UniqueID": "benpc.ImmersiveMultiFarm.Code",
-  "EntryDll": "ImmersiveMultiFarmCode.dll",
-  "MinimumApiVersion": "4.0.0"
-}
