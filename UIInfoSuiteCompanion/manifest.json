@@ -1,7 +1,7 @@
 {
   "Name": "UI Info Suite Companion",
   "Author": "benpc",
-  "Version": "1.1.0",
+  "Version": "1.1.1",
   "Description": "Adds bookseller and festival icons to UI Info Suite's icon row, hides the cart icon once anyone visits, shows each player their own builder from Robin's Little Helpers (with his face), and adds start time and location to festival hovers on the calendar.",
   "UniqueID": "benpc.UIInfoSuiteCompanion",
   "EntryDll": "UIInfoSuiteCompanion.dll",
