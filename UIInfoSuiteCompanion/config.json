@@ -1,0 +1,9 @@
+{
+  "ShowBooksellerIcon": true,
+  "HideBooksellerAfterVisit": true,
+  "HideCartWhenAnyoneVisited": true,
+  "ShowBuilderIcon": true,
+  "CalendarFestivalDetails": true,
+  "ShowFestivalIcon": true,
+  "IncludePassiveFestivals": true
+}

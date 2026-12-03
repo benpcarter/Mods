@@ -1,0 +1,12 @@
+{
+  "Name": "Stardew Fixes Companion",
+  "Author": "benpc",
+  "Version": "1.0.0",
+  "Description": "Small fixes to the base game. Statue of Blessings blessings stay with your character for the day, so they come back if you get disconnected and rejoin.",
+  "UniqueID": "benpc.StardewFixesCompanion",
+  "EntryDll": "StardewFixesCompanion.dll",
+  "MinimumApiVersion": "4.0.0",
+  "Dependencies": [
+    { "UniqueID": "spacechase0.GenericModConfigMenu", "IsRequired": false }
+  ]
+}
