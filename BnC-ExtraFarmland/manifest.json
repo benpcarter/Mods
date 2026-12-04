@@ -1,7 +1,7 @@
 {
   "Name": "BnC-Extra Farmland",
   "Author": "BnC",
-  "Version": "1.5.2",
+  "Version": "1.5.3",
   "Description": "Makes Grampleton Fields, and all of Forest West once the Aurora Vineyard is unlocked, work like part of the farm (plus any location a mod marks as farmland, such as Immersive Multi Farm's Four Corners Farm): crows (scarecrows protect), grass spreads, and storms strike there with their own roll, so each needs its own lightning rods. Hay from cutting grass goes to the silos on the farm your house or cabin is on first, then the main farm, then other farms. Barns and coops feed only from their own farm's silos.",
   "UniqueID": "BnC-ExtraFarmland",
   "EntryDll": "BnC-ExtraFarmland.dll",
