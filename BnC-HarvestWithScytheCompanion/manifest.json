@@ -1,7 +1,7 @@
 {
   "Name": "BnC-Harvest With Scythe Companion",
   "Author": "BnC",
-  "Version": "1.1.0",
+  "Version": "1.1.1",
   "Description": "Cutting grass with a sword gives hay at the rate of the best scythe you own (companion to Harvest With Scythe's HarvestWithSword option). Always Hay works for swords too, every bit of hay you get shows a pop-up (which stays up longer), and Always Hay gives real hay instead of Error Items.",
   "UniqueID": "BnC-HarvestWithScytheCompanion",
   "EntryDll": "BnC-HarvestWithScytheCompanion.dll",

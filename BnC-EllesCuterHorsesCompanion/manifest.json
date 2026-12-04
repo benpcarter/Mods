@@ -1,7 +1,7 @@
 {
   "Name": "BnC-Elle's Cuter Horses Companion",
   "Author": "BnC",
-  "Version": "2.1.0",
+  "Version": "2.1.1",
   "Description": "Each horse gets its own look from Elle's Cuter Horses: right-click a stable to pick its horse's coat, rainbow mane, and saddle, pad and bridle colours, with a live preview. Clicking the horse itself still mounts it. Replaces the old Alternative Textures horse skins (their looks carry over).",
   "UniqueID": "BnC-EllesCuterHorsesCompanion",
   "EntryDll": "BnC-EllesCuterHorsesCompanion.dll",

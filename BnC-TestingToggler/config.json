@@ -9,5 +9,6 @@
   "UnlockMinecarts": true,
   "StableAndHorse": true,
   "StarterFurniture": true,
-  "ClearImmersiveMultiFarm": true
+  "ClearImmersiveMultiFarm": true,
+  "SiloEachFarm": true
 }
