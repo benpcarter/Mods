@@ -8,7 +8,7 @@
   "AlwaysSunny": true,
   "UnlockMinecarts": true,
   "StableAndHorse": true,
+  "SiloEachFarm": true,
   "StarterFurniture": true,
-  "ClearImmersiveMultiFarm": true,
-  "SiloEachFarm": true
+  "ClearImmersiveMultiFarm": true
 }
