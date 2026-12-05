@@ -6,9 +6,9 @@
   "FastBuilds": false,
   "FullEnergy": false,
   "AlwaysSunny": false,
-  "UnlockMinecarts": true,
-  "StableAndHorse": true,
-  "SiloEachFarm": true,
+  "UnlockMinecarts": false,
+  "StableAndHorse": false,
+  "SiloEachFarm": false,
   "StarterFurniture": false,
   "ClearImmersiveMultiFarm": false
 }
