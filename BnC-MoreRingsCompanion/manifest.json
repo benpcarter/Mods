@@ -1,0 +1,12 @@
+{
+  "Name": "BnC-More Rings Companion",
+  "Author": "BnC",
+  "Version": "1.0.0",
+  "Description": "Lays out Wear More Rings' ring slots (up to 20) in a tidy grid on the inventory page and makes the menu taller so the farm, money and date text sit below the slots instead of under them.",
+  "UniqueID": "BnC-MoreRingsCompanion",
+  "EntryDll": "BnC-MoreRingsCompanion.dll",
+  "MinimumApiVersion": "4.0.0",
+  "Dependencies": [
+    { "UniqueID": "bcmpinc.WearMoreRings", "IsRequired": true }
+  ]
+}
