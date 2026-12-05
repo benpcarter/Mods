@@ -1,7 +1,7 @@
 {
   "Name": "BnC-Immersive Multi Farm",
   "Author": "BnC",
-  "Version": "0.6.1",
+  "Version": "0.6.2",
   "Description": "A new farm type: Immersive Farm 2 Remastered as the farm, plus Aimon's Mega Four Corners Farm as a second farm of its own (Four Corners Farm). A warp cave through IF2R's minecart tunnel links them and Grampleton Fields; Grampleton gets a warp grid. Map part; needs its code part (the folder beside it).",
   "UniqueID": "BnC-ImmersiveMultiFarm",
   "ContentPackFor": {

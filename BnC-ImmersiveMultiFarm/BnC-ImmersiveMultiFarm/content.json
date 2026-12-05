@@ -153,7 +153,7 @@
     ** The warp cave (through IF2R's minecart tunnel on the farm)
     *********/
     // The game's farm cave made larger, with eight warp pads in a circle: blue to Four Corners Farm, dark green to
-    // Grampleton Fields (beside its east minecart), and six white ones with no warp yet. The exit leads back out of
+    // Grampleton Fields (the top-right spot of its warp hub, by the north-east minecart), and six white ones with no warp yet. The exit leads back out of
     // IF2R's minecart tunnel.
     {
       "Action": "Load",
@@ -176,8 +176,7 @@
     /*********
     ** Grampleton Fields
     *********/
-    // A dark green pad just left of where riders arrive at its east minecart (by the hill with the tower), back to the
-    // warp cave. Only the changed tiles are in the patch, laid over the map.
+    // A dark green pad, the top-right spot of the warp hub by the north-east minecart, back to the warp cave. Only the changed tiles are in the patch, laid over the map.
     {
       "Action": "EditMap",
       "Target": "Maps/Custom_GrampletonFields",
@@ -186,8 +185,8 @@
       "Priority": "Late",
       "When": { "FarmType": "BnC-ImmersiveMultiFarm", "HasMod": "flashshifter.GrampletonFields" }
     },
-    // Warp grid: a hub of white pads (3 rows of 3, minus the top right) below and right of the hill with the tower; each
-    // leads to one of a 3x3 grid of pads spread over the fields (minus the top right, near the hub), and back. Any farm type (it only makes the fields quicker to cross).
+    // Warp grid: a hub of white pads (3 rows of 3, 3 tiles apart; the top right is the green cave pad) on the dirt spots
+    // by the north-east minecart; each leads to one pad out in the fields (spots picked by hand), and back. Any farm type (it only makes the fields quicker to cross).
     {
       "Action": "EditMap",
       "Target": "Maps/Custom_GrampletonFields",

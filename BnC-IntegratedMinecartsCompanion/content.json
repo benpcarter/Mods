@@ -32,6 +32,17 @@
       ]
     },
 
+    // Grampleton Fields: only Integrated Minecarts' north-east stop is kept (the West and South stops are switched off
+    // in its settings), so it's called just "Grampleton Fields".
+    {
+      "LogName": "Grampleton Fields stop name",
+      "Action": "EditData",
+      "Target": "Data/Minecarts",
+      "TargetField": ["Default", "Destinations", "jibb.GrampletonFieldsE"],
+      "Entries": { "DisplayName": "{{i18n: GrampletonFields}}" },
+      "When": { "HasMod": "flashshifter.GrampletonFields" }
+    },
+
     // The cart, on every non-festival beach map: the normal one and the Night Market one (the Night Market
     // swaps the whole Beach map out, so edits to Maps/Beach don't show then). The Luau and Jellies maps
     // are festival maps where nobody can ride carts anyway, so they're left alone.
