@@ -1,8 +1,8 @@
-{
+﻿{
   "Name": "BnC-Testing Toggler",
   "Author": "BnC",
-  "Version": "1.2.0",
-  "Description": "Testing aids you can switch on and off in the config menu: money, building materials, a Silo kit, fast builds, full energy, sunny weather, minecarts, a stable and horse, starter furniture, clearing a new Immersive Multi Farm, and Robin's multiple-builds override. All off by default.",
+  "Version": "1.3.0",
+  "Description": "Testing aids you can switch on and off in the config menu: money, building materials, a Silo kit, fast builds, full energy, sunny weather, minecarts, a stable and horse, starter furniture, clearing a new Immersive Multi Farm, Robin's multiple-builds override, and a one-time test setup (tt_testsetup) for the test log. All off by default.",
   "UniqueID": "BnC-TestingToggler",
   "EntryDll": "BnC-TestingToggler.dll",
   "MinimumApiVersion": "4.0.0",
@@ -10,3 +10,4 @@
     { "UniqueID": "spacechase0.GenericModConfigMenu", "IsRequired": false }
   ]
 }
+
