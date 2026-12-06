@@ -1,7 +1,7 @@
-{
+﻿{
   "Name": "BnC-Real Trees",
   "Author": "BnC",
-  "Version": "1.2.0",
+  "Version": "1.2.1",
   "Description": "Turns painted, uncuttable ordinary trees and stumps in SVE and other map mods into real trees (towns, festivals and decorations left alone). Stumps regrow into trees after you clear them.",
   "UniqueID": "BnC-RealTrees",
   "EntryDll": "BnC-RealTrees.dll",

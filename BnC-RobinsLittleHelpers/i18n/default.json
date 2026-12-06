@@ -1,7 +1,17 @@
 {
   // Robin's line when she sends a helper. Tokens: {{building}}, {{days}}.
   "send.Ted": "Alright! I'm sending Ted out to your farm. He'll get started on your {{building}} as soon as he gets there. It'll be ready in {{days}}.",
-  "send.Fred": "Fred's on it! He'll head out to your farm and get that {{building}} going. Give him {{days}}.",
+  // Fred and Red: Robin's line, then his answer in his own box (reply.Name), then her last word (after.Name).
+  // Fred (in red, colorblind, thinks it's brown) always comes right before Red (in brown, knows it).
+  "send.Fred": "Next up is Fred. Ooh, red overalls, Fred? Bold. I like it.$h",
+  "reply.Fred": "Red? These are brown. Good, honest brown. Like a fence post. Red's the one in red. Says so in his name.",
+  "after.Fred": "...Sure, Fred. Brown. Go get started on that {{building}}. Should take {{days}}.$3",
+
+  "send.Red": "Alright, today you'll have Red. In... brown.$3#$b#And there's Fred in bright red, swearing up and down it was brown.#$b#Is this a bit? Are you two doing a bit?$a",
+  "reply.Red": "Don't tell him. Fred's colorblind. When we were kids, Mom told him the red overalls were brown so he'd stop fighting me for mine. Thirty years. We're not stopping now.",
+  "after.Red": "...I'm getting all of you name tags. Red, the {{building}}. {{days}}. Go.$s",
+
+
   "send.Ed": "Ed's up today. He's a slow walker, but he's a hard worker. Your {{building}} will be ready in {{days}}.",
   "send.Ned": "I'll send Ned over. He'll start on your {{building}} once he gets to your farm. {{days}} and you're all set.",
   "send.Jed": "Jed's turn! He'll walk out to your farm and get your {{building}} started. Should take {{days}}.",
@@ -9,15 +19,23 @@
   "send.Craig": "Oh, I guess it's freakin' Craig today. Good luck farmer.",
   // $3 is Robin's wide-eyed portrait (the closest she has to startled).
   "send.Ded": "Today you'll have-#$b#OH! DED! I didn't hear you come in! This is Ded, BUT HE'S NOT DEAD! At least that's what Ted insists!$3",
+  // After Robin's startled line, Ded moans (his own box), then Robin sends him off: one of each, picked at random.
+  "reply.Ded": "euuuggghhhh...|...sowwy... auuuughhh...|urrrrrrrrrr...",
+  "after.Ded": "Anyway. Go get started on that {{building}}, Ded. Should take {{days}}.#$b#And stop sneaking up on people!$a|Right. Head out and start on the {{building}}. {{days}}, tops.#$b#And for the love of Yoba, quit sneaking up on everybody!$a|Fine. Your {{building}} is waiting, Ded. That's {{days}} of work.#$b#And please, PLEASE, make some noise when you walk into a room. Don't sneak up on anybody!$a",
 
   // What a helper says when you talk to him (one picked at random, split on |). Ded only ever says "...".
   "talk": "Hey.|Yep.|Mm-hm.|Just working.|...Oh. Hi.|Can't talk. On the clock.|Robin's got me on this one.|Nice day for it, I guess.|Hammer. Nail. Repeat.|Yeah, yeah. It'll get done.",
 
   // Craig is the opposite of everyone else: super happy, chipper and talkative.
-  "talk.Craig": "I don't know how many purple heart friends you have, but it's at LEAST one.|Hiya! Oh boy, oh boy, you came to see me! Nobody ever comes to see me! Well, except Robin, but she mostly yells.|Did you know a hammer is basically just a really committed rock on a stick? I think about that a lot!|Best. Job. EVER. I get to make stuff AND be outside AND you're here! Triple win!|Robin says measure twice, cut once. I say measure zero times and cut with your heart!|You look GREAT today! Not that you didn't yesterday. You always look great. Okay, bye! Wait, come back! Okay, bye!|Fun fact: I have built eleven things and only four of them fell down! That's a winning record!|If this building could talk, I bet it would say thank you. I'd say you're welcome. We'd be friends.",
+  // Red (knows he's in brown) and Fred (colorblind, thinks he's the one in brown), when you talk to them.
+  "talk.Red": "Before you ask: yes, it's brown. Yes, I'm Red. No, I won't be taking questions.|Fred thinks I'm the one in red. Let him have this.|It's not brown. It's 'deep barn red, weathered.' Says so on the tag.|Robin keeps looking at me funny. Is there something on my hat?|You'd think a guy named Red would wear red. You'd think a guy named Fred would know what red is. Mom had a system.|Brown hides sawdust. Red shows everything. Don't tell Fred.",
+  "talk.Fred": "Like the overalls? Brown. Classic. Never goes out of style.|My brother Red finally started wearing red. Took him long enough.|People keep calling me 'the red one.' I think they mean my sunburn.|Robin says my overalls are 'very red.' She's been working too hard.|Brown hides the sawdust. That's why I wear it.",
+
+
+  "talk.Craig": "I don't know how many iridium heart friends you have, but it's at LEAST one.|Hiya! Oh boy, oh boy, you came to see me! Nobody ever comes to see me! Well, except Robin, but she mostly yells.|Did you know a hammer is basically just a really committed rock on a stick? I think about that a lot!|Best. Job. EVER. I get to make stuff AND be outside AND you're here! Triple win!|Robin says measure twice, cut once. I say measure zero times and cut with a good attitude!|You look GREAT today! Not that you didn't yesterday. You always look great. Okay, bye! Wait, come back! Okay, bye!|Fun fact: I have built eleven things and only four of them fell down! That's a winning record!|If this building could talk, I bet it would say thank you. I'd say you're welcome. We'd be friends.",
 
   // Ded's moans: when you talk to him, and now and then over his head.
-  "talk.Ded": "euuuggghhhh...|auuuuughhh...|urrrrrrrrrr...",
+  "talk.Ded": "Euuuggghhhh...|Auuuuughhh...|Urrrrrrrrrr...",
 
   // Demetrius, once, the day after you first meet Ded.
   "demetrius.ded": "I saw one of Robin's workers shuffling past the lab. Ded, I believe she called him.#$b#Pale. Greenish. That slow, dragging gait. And the sounds he makes...$s#$b#It got me thinking. With enough electrical stimulation to the nervous system and some way to halt cellular decay... could you reanimate dead tissue? In theory, the bioelectric potential is still there...#$b#...No. No, that's absurd. The guy must just look extra strange.$h",
@@ -33,7 +51,7 @@
 
   // Ded's twin sneaks up on Robin. She startles, he moans, then she sends him off and tells him to quit sneaking up on people.
   "twin.robin.Ded": "Today you'll have-AAAH! Ded?! I just sent you out! How did you get behind me?!$3|Okay, next up is-GAH! Ded! Didn't I already send you to a job?!$3|And today you'll be working with- WHOA! Ded?! Weren't you just... leaving?$3",
-  "twin.Ded": "euuughhh... other... Ded... brother...|urrrrrr... twin... auuughhh...|...brother... Ded... euuuggghhhh...",
+  "twin.Ded": "Euuughhh... other... Ded... brother...|Urrrrrr... twin... auuughhh...|...brother... Ded... euuuggghhhh...",
   "twin.after.Ded": "His twin. Of course. There are TWO of them.$3#$b#Well, you'll do. Go get started on that {{building}}. Should take {{days}}.#$b#And stop sneaking up on people!$a|Twin brother. Right. Two of them. Wonderful.$3#$b#Okay, head out and start on the {{building}}. {{days}}, tops.#$b#And for the love of Yoba, quit sneaking up on everybody!$a|...So there's another one.$s#$b#Fine. Your {{building}} is waiting, Ded. That's {{days}} of work.#$b#And please, PLEASE, make some noise when you walk into a room. Don't sneak up on anybody!$a",
 
   "days.one": "1 day",
@@ -46,8 +64,8 @@
   // The next time you see Robin after Craig finishes something for you.
   "craig.complaint": "So... Craig finished your {{building}}.$s#$b#Did he actually do a good job? Be honest. Is everything straight? Any nails sticking out?#$b#Every time I send him out, I get calls. Last month he hung a barn door upside down. Upside down! I didn't even know you could do that.$a#$b#Frickin' Craig.$a#$b#Anyway, if anything looks off, you come tell me and I'll send somebody who is NOT Craig to fix it.$h",
 
-  "config.WalkSpeed": "Walking speed",
-  "config.WalkSpeed.tip": "Tiles a helper walks per 10 in-game minutes on the way to your farm. Lower is slower.",
+  "config.WalkSpeed": "Ed's walking speed",
+  "config.WalkSpeed.tip": "Ed is the slow walker: tiles he walks per 10 in-game minutes. Everyone else walks at a villager's pace, and Craig runs.",
   "config.ShowHelpers": "Show helpers",
   "config.ShowHelpers.tip": "Draw the helpers walking to your farm and working on the building site.",
   "config.HammerSounds": "Hammer sounds",

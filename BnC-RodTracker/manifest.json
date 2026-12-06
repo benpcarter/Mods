@@ -1,0 +1,9 @@
+{
+  "Name": "BnC-Rod Tracker (temporary)",
+  "Author": "BnC",
+  "Version": "0.1.0",
+  "Description": "Temporary diagnostic: writes to the SMAPI log every time bait or tackle on your fishing rods changes, with the time, place and the code that changed it. Remove once the disappearing-bait bug is found.",
+  "UniqueID": "BnC-RodTracker",
+  "EntryDll": "BnC-RodTracker.dll",
+  "MinimumApiVersion": "4.0.0"
+}
