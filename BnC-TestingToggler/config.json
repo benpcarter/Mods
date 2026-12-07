@@ -2,7 +2,7 @@
   "MaxMoney": false,
   "MaterialsChest": false,
   "SiloKit": false,
-  "MultipleBuilds": false,
+  "MultipleBuilds": true,
   "FastBuilds": false,
   "FullEnergy": false,
   "AlwaysSunny": false,
