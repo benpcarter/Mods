@@ -1,9 +1,10 @@
-{
+﻿{
   "Name": "BnC-Immersive Multi Farm (code)",
   "Author": "BnC",
-  "Version": "0.6.5",
+  "Version": "0.7.1",
   "Description": "Code part of Immersive Multi Farm: Four Corners Farm runs as a farm of its own (weeds and stones, forage, fish, night monsters), each farm's cave (Demetrius asks the first player who lives on that farm), and your horse following you through warp pads. Only active on the Immersive Multi Farm farm type.",
   "UniqueID": "BnC-ImmersiveMultiFarmCode",
   "EntryDll": "BnC-ImmersiveMultiFarmCode.dll",
-  "MinimumApiVersion": "4.0.0"
+  "MinimumApiVersion": "4.0.0",
+  "Dependencies": [ { "UniqueID": "BnC-ExtraFarmland", "IsRequired": false } ]
 }
