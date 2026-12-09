@@ -30,6 +30,7 @@
   "Crows": true,
   "GrassSpreads": true,
   "Lightning": true,
+  "LightningPerResident": true,
   "AnimalReport": true,
   "VineyardSize": "Original",
   "GrassSpreadsInExpandedVineyard": false,
