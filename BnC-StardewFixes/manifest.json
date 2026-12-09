@@ -1,8 +1,8 @@
 {
   "Name": "BnC-Stardew Fixes",
   "Author": "BnC",
-  "Version": "1.1.0",
-  "Description": "Small fixes to the base game. Statue of Blessings and Statue of the Dwarf King buffs stay with your character for the day, so they come back if you get disconnected and rejoin.",
+  "Version": "1.2.0",
+  "Description": "Small fixes to the base game. Statue of Blessings and Statue of the Dwarf King buffs stay with your character for the day, so they come back if you get disconnected and rejoin. The character creator dice gives female farmers mostly feminine hair.",
   "UniqueID": "BnC-StardewFixes",
   "EntryDll": "BnC-StardewFixes.dll",
   "MinimumApiVersion": "4.0.0",
