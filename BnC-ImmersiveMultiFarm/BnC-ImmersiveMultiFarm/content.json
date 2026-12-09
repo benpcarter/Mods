@@ -74,10 +74,22 @@
           "CanPlantHere": true,
           "ExcludeFromNpcPathfinding": true,
           "CreateOnLoad": { "MapPath": "Maps/BnC-ImmersiveMultiFarm_FourCorners", "AlwaysActive": true },
-          "CustomFields": { "BnC-ExtraFarmland/Farmland": "true" }
+          // StartingCabin: where a starting cabin goes when a new game picks "spread out" cabins: "x y order", the
+          // cabin's top-left tile (here where Aimon's farmhouse would stand: its door is at 104,58) and its place in
+          // line (Four Corners 1, Grampleton Fields 1000; a farm added later can take any number in between).
+          "CustomFields": { "BnC-ExtraFarmland/Farmland": "true", "BnC-ImmersiveMultiFarm/StartingCabin": "102 55 1" }
         }
       }
     },
+
+    /*********
+    ** Placeholder: more farms
+    *********/
+    // When you add another farm, give its Data/Locations entry a starting cabin spot so "spread out" cabins use it:
+    // the cabin's top-left tile (where the farmhouse would stand on that map: the house's door tile minus 2 across
+    // and 3 down), then its place in line, between Four Corners (1) and Grampleton Fields (1000). For example:
+    //   "CustomFields": { "BnC-ExtraFarmland/Farmland": "true", "BnC-ImmersiveMultiFarm/StartingCabin": "60 20 2" }
+    // The location must be one you can build on. Nothing else is needed: the code part reads every entry with it.
 
     /*********
     ** Minecarts
