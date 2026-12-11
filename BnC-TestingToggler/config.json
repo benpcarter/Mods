@@ -1,8 +1,8 @@
-{
+﻿{
   "MaxMoney": false,
   "MaterialsChest": false,
   "SiloKit": false,
-  "MultipleBuilds": true,
+  "MultipleBuilds": false,
   "FastBuilds": false,
   "FullEnergy": false,
   "AlwaysSunny": false,
