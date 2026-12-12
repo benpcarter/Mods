@@ -1,0 +1,49 @@
+{
+  "Format": "2.9.0",
+  "Changes": [
+    // ===== DEMETRIUS: PORTRAITS =====
+    // Base game sheets. Always edited: they're what he uses without Seasonal Cute Characters,
+    // or if SCC's "SlightlyCuterDemetrius" option is off.
+    {
+      "LogName": "Demetrius portraits (base game)",
+      "Action": "EditImage",
+      "Target": "Portraits/Demetrius, Portraits/Demetrius_Winter",
+      "FromFile": "assets/Portraits/{{TargetWithoutPath}}.png",
+      "Priority": "Late"
+    },
+    // Seasonal Cute Characters sheets (SCC loads these with Priority High; we draw over them late).
+    {
+      "LogName": "Demetrius portraits (Seasonal Cute Characters)",
+      "Action": "EditImage",
+      "Target": "Portraits/Demetrius_Spring, Portraits/Demetrius_Summer, Portraits/Demetrius_Fall, Portraits/Demetrius_Winter_Indoor, Portraits/Demetrius_Winter_Outdoor, Portraits/Demetrius_Beach, Portraits/Demetrius_FlowerDance, Portraits/Demetrius_SpiritsEve",
+      "FromFile": "assets/Portraits/SCC/{{TargetWithoutPath}}.png",
+      "Priority": "Late",
+      "When": { "HasMod": "Poltergeister.SeasonalCuteCharacters" }
+    },
+
+    // ===== DEMETRIUS: SPRITES =====
+    // Ready for sprite art: each patch turns itself on as soon as its PNG exists (see assets/Characters/README.txt).
+    {
+      "LogName": "Demetrius sprites (base game)",
+      "Action": "EditImage",
+      "Target": "Characters/Demetrius, Characters/Demetrius_Beach, Characters/Demetrius_Winter",
+      "FromFile": "assets/Characters/{{TargetWithoutPath}}.png",
+      "Priority": "Late",
+      "When": {
+        "HasMod |contains=Poltergeister.SeasonalCuteCharacters": false,
+        "HasFile:{{FromFile}}": true
+      }
+    },
+    {
+      "LogName": "Demetrius sprites (Seasonal Cute Characters)",
+      "Action": "EditImage",
+      "Target": "Characters/Demetrius, Characters/Demetrius_Spring, Characters/Demetrius_Summer, Characters/Demetrius_Fall, Characters/Demetrius_Winter_Indoor, Characters/Demetrius_Winter_Outdoor, Characters/Demetrius_Beach, Characters/Demetrius_FlowerDance, Characters/Demetrius_SpiritsEve",
+      "FromFile": "assets/Characters/SCC/{{TargetWithoutPath}}.png",
+      "Priority": "Late",
+      "When": {
+        "HasMod": "Poltergeister.SeasonalCuteCharacters",
+        "HasFile:{{FromFile}}": true
+      }
+    }
+  ]
+}

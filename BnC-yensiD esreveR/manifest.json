@@ -1,0 +1,12 @@
+{
+  "Name": "BnC-yensiD esreveR",
+  "Author": "BnC",
+  "Version": "1.0.1",
+  "Description": "Portrait (and later sprite) replacements. Demetrius: new red-haired face with glasses on every outfit. Edits Seasonal Cute Characters' sheets when it's installed, and the base game's sheets either way.",
+  "UniqueID": "BnC-yensiDesreveR",
+  "MinimumApiVersion": "4.0.0",
+  "ContentPackFor": { "UniqueID": "Pathoschild.ContentPatcher" },
+  "Dependencies": [
+    { "UniqueID": "Poltergeister.SeasonalCuteCharacters", "IsRequired": false }
+  ]
+}
