@@ -5,11 +5,11 @@
   // Fred (in red, colorblind, thinks it's brown) always comes right before Red (in brown, knows it).
   "send.Fred": "Next up is Fred. Ooh, red overalls, Fred? Bold. I like it.$h",
   "reply.Fred": "Red? These are brown. Good, honest brown. Like a fence post. Red's the one in red. Says so in his name.",
-  "after.Fred": "...Sure, Fred. Brown. Go get started on that {{building}}. Should take {{days}}.$3",
+  "after.Fred": "...Sure, Fred. Brown. Go get started on that {{building}}. Should take {{days}}.$6",
 
-  "send.Red": "Alright, today you'll have Red. In... brown.$3#$b#And there's Fred in bright red, swearing up and down it was brown.#$b#Is this a bit? Are you two doing a bit?$a",
+  "send.Red": "Alright, today you'll have Red. In... brown.$6#$b#And there's Fred in bright red, swearing up and down it was brown.#$b#Is this a bit? Are you two doing a bit?$6",
   "reply.Red": "Don't tell him. Fred's colorblind. When we were kids, Mom told him the red overalls were brown so he'd stop fighting me for mine. Thirty years. We're not stopping now.",
-  "after.Red": "...I'm getting all of you name tags. Red, the {{building}}. {{days}}. Go.$s",
+  "after.Red": "...I'm getting all of you name tags. Red, the {{building}}. {{days}}. Go.$6",
 
 
   "send.Ed": "Ed's up today. He's a slow walker, but he's a hard worker. Your {{building}} will be ready in {{days}}.",
@@ -17,11 +17,11 @@
   "send.Jed": "Jed's turn! He'll walk out to your farm and get your {{building}} started. Should take {{days}}.",
   "send.Zed": "Zed will take care of you. He's been doing this longer than I have! Your {{building}} will be ready in {{days}}.",
   "send.Craig": "Oh, I guess it's freakin' Craig today. Good luck farmer.",
-  // $3 is Robin's wide-eyed portrait (the closest she has to startled).
-  "send.Ded": "Today you'll have-#$b#OH! DED! I didn't hear you come in! This is Ded, BUT HE'S NOT DEAD! At least that's what Ted insists!$3",
+  // Robin's faces: $7 startled (added by this mod's portrait sheets), $6 deadpan, $3 exasperated. Ben picked these; see robin-faces.html.
+  "send.Ded": "Today you'll have-#$b#OH! DED! I didn't hear you come in! This is Ded, BUT HE'S NOT DEAD! At least that's what Ted insists!$7",
   // After Robin's startled line, Ded moans (his own box), then Robin sends him off: one of each, picked at random.
   "reply.Ded": "euuuggghhhh...|...sowwy... auuuughhh...|urrrrrrrrrr...",
-  "after.Ded": "Anyway. Go get started on that {{building}}, Ded. Should take {{days}}.#$b#And stop sneaking up on people!$a|Right. Head out and start on the {{building}}. {{days}}, tops.#$b#And for the love of Yoba, quit sneaking up on everybody!$a|Fine. Your {{building}} is waiting, Ded. That's {{days}} of work.#$b#And please, PLEASE, make some noise when you walk into a room. Don't sneak up on anybody!$a",
+  "after.Ded": "Anyway. Go get started on that {{building}}, Ded. Should take {{days}}.#$b#And stop sneaking up on people!$3|Right. Head out and start on the {{building}}. {{days}}, tops.#$b#And for the love of Yoba, quit sneaking up on everybody!$3|Fine. Your {{building}} is waiting, Ded. That's {{days}} of work.#$b#And please, PLEASE, make some noise when you walk into a room. Don't sneak up on anybody!$3",
 
   // What a helper says when you talk to him (one picked at random, split on |). Ded only ever says "...".
   "talk": "Hey.|Yep.|Mm-hm.|Just working.|...Oh. Hi.|Can't talk. On the clock.|Robin's got me on this one.|Nice day for it, I guess.|Hammer. Nail. Repeat.|Yeah, yeah. It'll get done.",
@@ -43,16 +43,16 @@
   // When the next guy in line is already out on another job (more jobs going than there are helpers).
   // Robin asks, he answers in his own box, then Robin gives her usual send-off line.
   // Each is a pool: one line is picked at random each time, split on |.
-  "twin.robin": "Okay, today you'll have... {{helper}}? Wait. Didn't I already send you out on a job?$3|Alright, {{helper}} will- hold on. {{helper}}, I watched you walk out that door this morning.$3|{{helper}}? You're supposed to be on a job right now. How'd you get back here so fast?$3|Says here {{helper}} is already out on a site... and yet, here you are.$3|Hang on. {{helper}}? Did you forget something? Like the job I sent you on?$3",
+  "twin.robin": "Okay, today you'll have... {{helper}}? Wait. Didn't I already send you out on a job?$7|Alright, {{helper}} will- hold on. {{helper}}, I watched you walk out that door this morning.$7|{{helper}}? You're supposed to be on a job right now. How'd you get back here so fast?$7|Says here {{helper}} is already out on a site... and yet, here you are.$6|Hang on. {{helper}}? Did you forget something? Like the job I sent you on?$6",
   "twin.helper": "I'm his twin brother. {{helper}}.|Common mistake. I'm the other {{helper}}. Twin brother.|That was my twin. I'm {{helper}}. Mom wasn't big on variety.|Nope. Twin. Also {{helper}}. We get that a lot.|You're thinking of my brother {{helper}}. I'm {{helper}}. The handsome one.|Twin. Same name, same hat. Different guy.",
 
-  "twin.robin.Craig": "Great, another one?!$a|Oh no. Oh no no no. There's TWO of you?!$a|Please tell me you're not another Craig.$s|Not again. Which Craig are you?!$a",
+  "twin.robin.Craig": "Great, another one?!$3|Oh no. Oh no no no. There's TWO of you?!$7|Please tell me you're not another Craig.$6|Not again. Which Craig are you?!$3",
   "twin.Craig": "Nope! I'm his twin brother! Also Craig! Mom really liked the name! Isn't that great?!|Yep! Another Craig! Double the Craig, double the fun!|Twin brother! We're identical, except I'm the fun one! Well, we're both the fun one!|Hi! I'm the OTHER Craig! People say I'm the better one! Mostly I say that!",
 
   // Ded's twin sneaks up on Robin. She startles, he moans, then she sends him off and tells him to quit sneaking up on people.
-  "twin.robin.Ded": "Today you'll have-AAAH! Ded?! I just sent you out! How did you get behind me?!$3|Okay, next up is-GAH! Ded! Didn't I already send you to a job?!$3|And today you'll be working with- WHOA! Ded?! Weren't you just... leaving?$3",
+  "twin.robin.Ded": "Today you'll have-AAAH! Ded?! I just sent you out! How did you get behind me?!$7|Okay, next up is-GAH! Ded! Didn't I already send you to a job?!$7|And today you'll be working with- WHOA! Ded?! Weren't you just... leaving?$7",
   "twin.Ded": "Euuughhh... other... Ded... brother...|Urrrrrr... twin... auuughhh...|...brother... Ded... euuuggghhhh...",
-  "twin.after.Ded": "His twin. Of course. There are TWO of them.$3#$b#Well, you'll do. Go get started on that {{building}}. Should take {{days}}.#$b#And stop sneaking up on people!$a|Twin brother. Right. Two of them. Wonderful.$3#$b#Okay, head out and start on the {{building}}. {{days}}, tops.#$b#And for the love of Yoba, quit sneaking up on everybody!$a|...So there's another one.$s#$b#Fine. Your {{building}} is waiting, Ded. That's {{days}} of work.#$b#And please, PLEASE, make some noise when you walk into a room. Don't sneak up on anybody!$a",
+  "twin.after.Ded": "His twin. Of course. There are TWO of them.$6#$b#Well, you'll do. Go get started on that {{building}}. Should take {{days}}.#$b#And stop sneaking up on people!$3|Twin brother. Right. Two of them. Wonderful.$6#$b#Okay, head out and start on the {{building}}. {{days}}, tops.#$b#And for the love of Yoba, quit sneaking up on everybody!$3|...So there's another one.$s#$b#Fine. Your {{building}} is waiting, Ded. That's {{days}} of work.#$b#And please, PLEASE, make some noise when you walk into a room. Don't sneak up on anybody!$3",
 
   "days.one": "1 day",
   "days.many": "{{count}} days",
@@ -62,7 +62,7 @@
   "busy": "{{helper}} is still out working on your {{building}}. One project at a time, okay? You can still shop, though.",
 
   // The next time you see Robin after Craig finishes something for you.
-  "craig.complaint": "So... Craig finished your {{building}}.$s#$b#Did he actually do a good job? Be honest. Is everything straight? Any nails sticking out?#$b#Every time I send him out, I get calls. Last month he hung a barn door upside down. Upside down! I didn't even know you could do that.$a#$b#Frickin' Craig.$a#$b#Anyway, if anything looks off, you come tell me and I'll send somebody who is NOT Craig to fix it.$h",
+  "craig.complaint": "So... Craig finished your {{building}}.$6#$b#Did he actually do a good job? Be honest. Is everything straight? Any nails sticking out?#$b#Every time I send him out, I get calls. Last month he hung a barn door upside down. Upside down! I didn't even know you could do that.$3#$b#Frickin' Craig.$3#$b#Anyway, if anything looks off, you come tell me and I'll send somebody who is NOT Craig to fix it.$h",
 
   "config.WalkSpeed": "Ed's walking speed",
   "config.WalkSpeed.tip": "Ed is the slow walker: tiles he walks per 10 in-game minutes. Everyone else walks at a villager's pace, and Craig runs.",
