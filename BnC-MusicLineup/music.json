@@ -1,0 +1,17 @@
+{
+  // Your songs. Put the files in the "music" folder next to this file, then add one entry per song below.
+  // Leave out any filter you don't need: a missing filter means "any".
+  // See HOW-TO.md for every option. After editing, type  music_reload  in the SMAPI window (or restart the game).
+  "Songs": [
+    // Example (copy it, remove the // at the start of each line, and change the file name):
+    // {
+    //   "File": "my-spring-song.ogg",            // file in the music folder
+    //   "Mode": "Lineup",                        // Lineup = joins the daily song rotation. Theme = plays whenever you're in one of the Locations
+    //   "Seasons": [ "spring", "summer" ],       // spring, summer, fall, winter
+    //   "Locations": [ "Farm", "Town" ],         // internal names: type  music_list  in SMAPI to see where you are
+    //   "Weather": [ "Sun", "Wind" ],            // Sun, Rain, Storm, Snow, Wind, GreenRain
+    //   "From": 600,                              // game time, 600 = 6am, 1300 = 1pm
+    //   "To": 1700
+    // }
+  ]
+}
