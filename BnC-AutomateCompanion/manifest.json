@@ -1,7 +1,7 @@
 {
   "Name": "BnC-Automate Companion",
   "Author": "BnC",
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "Description": "Companion to Automate: machine sounds and smoke stay at the machine, crab pots connect across small gaps of water, and farmhands get the overlay (U) away from the farm.",
   "UniqueID": "BnC-AutomateCompanion",
   "EntryDll": "BnC-AutomateCompanion.dll",
