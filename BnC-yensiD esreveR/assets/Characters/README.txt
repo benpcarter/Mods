@@ -1,15 +1,12 @@
-Sprite sheets go here. Each one is picked up automatically as soon as the file exists (no config needed).
-Demetrius sprite sheets are 64x256 (16x32 frames, 4 columns x 8 rows), same layout as the originals.
+Demetri's walking sprites (64x256, 16x32 frames).
 
-Without Seasonal Cute Characters (base game), put in this folder:
-  Demetrius.png          normal
-  Demetrius_Beach.png    beach outfit
-  Demetrius_Winter.png   winter outfit
+  Demetrius.png, Demetrius_Beach.png, Demetrius_Winter.png   base game outfits (used without Seasonal Cute Characters)
+  SCC/Demetrius_<outfit>.png                                 Seasonal Cute Characters outfits
 
-With Seasonal Cute Characters, put in the SCC folder:
-  SCC/Demetrius_Spring.png, SCC/Demetrius_Summer.png, SCC/Demetrius_Fall.png,
-  SCC/Demetrius_Winter_Indoor.png, SCC/Demetrius_Winter_Outdoor.png,
-  SCC/Demetrius_Beach.png, SCC/Demetrius_FlowerDance.png, SCC/Demetrius_SpiritsEve.png
-  SCC/Demetrius.png      only if you also want to replace the calendar/default sheet
-                         (SCC paints this one with the current season's outfit)
-SCC draws a nose overlay on its sprites first; these sheets are drawn after it, so include the nose you want.
+Like Seasonal Cute Characters, every sheet is drawn WITHOUT a nose, and <sheet>_Nose.png is laid on top of it
+unless SCC's "HideNoses" setting is on. Without SCC the nose is always shown. Changing that setting in game applies at once.
+
+Made by art/tools/sprites.py + art/tools/split.py: hair and skin recolored to the portrait colors, glasses added,
+skin-colored ears on the back view. Clothes untouched.
+Edit them in the game's Mods folder copy: a saved PNG reloads in game within a second.
+Delete a sheet to let that outfit go back to the other mod's / base game's sprite.

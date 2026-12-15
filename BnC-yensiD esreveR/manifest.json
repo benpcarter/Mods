@@ -1,12 +1,13 @@
 {
   "Name": "BnC-yensiD esreveR",
   "Author": "BnC",
-  "Version": "1.0.1",
-  "Description": "Portrait (and later sprite) replacements. Demetrius: new red-haired face with glasses on every outfit. Edits Seasonal Cute Characters' sheets when it's installed, and the base game's sheets either way.",
+  "Version": "1.5.0",
+  "Description": "Character makeovers. Demetrius becomes Cornelius: new red-haired face with glasses on every portrait and sprite (Seasonal Cute Characters or base game), and his name changed everywhere it's shown. Maru becomes Marianne: Ben's orange-haired face with a pencil in her bun on every outfit portrait, matching walking sprites with short hair and red glasses (Seasonal Cute Characters), and her name changed everywhere it's shown. Edited PNGs in assets/ reload in game as soon as they're saved.",
   "UniqueID": "BnC-yensiDesreveR",
+  "EntryDll": "BnC-yensiDesreveR.dll",
   "MinimumApiVersion": "4.0.0",
-  "ContentPackFor": { "UniqueID": "Pathoschild.ContentPatcher" },
   "Dependencies": [
-    { "UniqueID": "Poltergeister.SeasonalCuteCharacters", "IsRequired": false }
+    { "UniqueID": "Poltergeister.SeasonalCuteCharacters", "IsRequired": false },
+    { "UniqueID": "FlashShifter.StardewValleyExpandedCP", "IsRequired": false }
   ]
 }
