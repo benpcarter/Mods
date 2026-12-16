@@ -27,7 +27,7 @@
       "Action": "EditData",
       "Target": "Strings/UI",
       "Entries": {
-        "BnC-ImmersiveMultiFarm": "Immersive Multi Farm_Immersive Farm 2 as your farm, plus Four Corners, Wild Haven, Four Acres, Puffin Beach and Beach Farm Remastered as farms of their own, linked by warp pads and by the minecarts."
+        "BnC-ImmersiveMultiFarm": "Immersive Multi Farm_Immersive Farm 2 as your farm, plus Four Corners, Wild Haven, Acres, Puffin Beach and Beach Farm Remastered as farms of their own, linked by warp pads and by the minecarts."
       }
     },
     {
@@ -55,7 +55,7 @@
     ** Four Corners Farm: a second farm of its own
     *********/
     // Aimon's Mega Four Corners Farm (shrine removed, a mine entrance with its minecart at the top of the tunnel ring,
-    // a red pad to the warp cave; its north, east and south exits lead to Wild Haven, the farm and Four Acres). Crops, trees and buildings work there (always active, so it's in Robin's build
+    // a red pad to the warp cave; its north and south exits lead to Wild Haven and Acres; its east exit, to the farm, comes later). Crops, trees and buildings work there (always active, so it's in Robin's build
     // menu and its crops and animals update while no one is there); hay is per location in the game,
     // so its silos are its own. Extra Farmland gives it crows, grass spreading and its own lightning (it picks up
     // locations marked as farmland); the code part adds weeds and stones, forage and fish, and night monsters.
@@ -85,17 +85,21 @@
     /*********
     ** The grid's other farms
     *********/
-    // Ben's grid (walking links between them come later, once he's looked round; for now every exit is blocked):
+    // Ben's grid, linked on foot where the maps already have exits facing each other (Wild Haven - Four Corners - Acres,
+    // Puffin Beach - Beach Farm Remastered); the farm - Four Corners and Puffin Beach - Acres links need new exits and
+    // come later:
     //                 Wild Haven
     //                     |
     //                Four Corners --- the farm (IF2R)
     //                     |
-    //  Puffin Beach --- Four Acres
+    //  Puffin Beach --- Acres
     //       |
     //  Beach Farm Remastered
-    // Each map takes its mod's "clear the clutter" options (Wild Haven's fences off, Four Acres' and Beach Farm
-    // Remastered's Clean versions). Each is a farm of its own like Four Corners Farm (always active, buildable, Extra Farmland farmland), with a pad of
-    // its own colour to the warp cave beside its minecart stop, near where its farmhouse would stand, and its cave door
+    // Each map takes its mod's "clear the clutter" options (Wild Haven's fences off, Acres' and Beach Farm
+    // Remastered's Clean versions); inner fences (all of Wild Haven's) and grandpa shrines are gone, and Ben's marked-up
+    // screenshots (2026-12-15) placed each pad beside the map's own minecart (Puffin Beach's in a new tunnel), the
+    // rabbit statue where Warp Totem: Farm drops you, a bridge on Acres and the starting cabin on Beach Farm Remastered. Each is a farm of its own like Four Corners Farm (always active, buildable, Extra Farmland farmland), with a pad of
+    // its own colour to the warp cave beside its minecart stop, and its cave door
     // leading to a farm cave of its own (Demetrius asks there too). The code part gives each the forage, fish and
     // artifact spots of the farm type it comes from, weeds each morning and night monsters. The maps are built by
     // MapTools ("farmgallery multi"), from the installed mods' maps; their tilesheets are loaded by those mods (or the
@@ -117,7 +121,7 @@
       "Entries": {
         "BnC-ImmersiveMultiFarm_WildHaven": {
           "DisplayName": "Wild Haven Farm",
-          "DefaultArrivalTile": { "X": 112, "Y": 13 },
+          "DefaultArrivalTile": { "X": 100, "Y": 6 },
           "CanPlantHere": true,
           "ExcludeFromNpcPathfinding": true,
           "CreateOnLoad": { "MapPath": "Maps/BnC-ImmersiveMultiFarm_WildHaven", "AlwaysActive": true },
@@ -145,7 +149,7 @@
       },
       "When": { "FarmType": "BnC-ImmersiveMultiFarm" }
     },
-    // Four Acres Farm: Four Acres, its Clean version. Orange pad.
+    // Acres Farm: Four Acres, its Clean version, with a stone bridge over the river below its cave. Orange pad.
     {
       "Action": "Load",
       "Target": "Maps/BnC-ImmersiveMultiFarm_FourAcres",
@@ -161,15 +165,15 @@
       "Target": "Data/Locations",
       "Entries": {
         "BnC-ImmersiveMultiFarm_FourAcres": {
-          "DisplayName": "Four Acres Farm",
-          "DefaultArrivalTile": { "X": 178, "Y": 16 },
+          "DisplayName": "Acres Farm",
+          "DefaultArrivalTile": { "X": 186, "Y": 3 },
           "CanPlantHere": true,
           "ExcludeFromNpcPathfinding": true,
           "CreateOnLoad": { "MapPath": "Maps/BnC-ImmersiveMultiFarm_FourAcres", "AlwaysActive": true },
           "CustomFields": { "BnC-ExtraFarmland/Farmland": "true", "BnC-ImmersiveMultiFarm/StartingCabin": "176 8 3" }
         },
         "BnC-ImmersiveMultiFarm_FourAcresCave": {
-          "DisplayName": "Four Acres Cave",
+          "DisplayName": "Acres Cave",
           "DefaultArrivalTile": { "X": 8, "Y": 11 },
           "ExcludeFromNpcPathfinding": true,
           "CreateOnLoad": { "MapPath": "Maps/BnC-ImmersiveMultiFarm_FourAcresCave" }
@@ -186,7 +190,7 @@
       "Action": "EditData",
       "Target": "Data/Events/BnC-ImmersiveMultiFarm_FourAcres",
       "Entries": {
-        "BnC-ImmersiveMultiFarm_FourAcresCave/m 25000/t 600 1200/BnC-ImmersiveMultiFarm_CaveUnclaimed BnC-ImmersiveMultiFarm_FourAcresCave": "continue/132 5/farmer 132 7 2 Demetrius 132 9 0/pause 1500/speak Demetrius \"Hi @! I have some good news for you. A few days ago I made a breakthrough in my research on the local environment.$h#$b#You know that empty cave here on Four Acres Farm, over in the cliffs?#$b#I'd like to set it up to attract some local species. That way I can observe them in a more controlled environment. And you can harvest whatever products they produce.#$b#I can either set up the cave to attract mushrooms or fruit bats. The bats will sometimes leave fruit for you to collect.\"/BnC-ImmersiveMultiFarm_Cave BnC-ImmersiveMultiFarm_FourAcresCave/speak Demetrius \"Alright! I'll go set it up for you right now! It shouldn't take any time at all.$h#$b#Thanks for letting me do this.\"/end dialogue Demetrius \"I'm excited to see what happens with that cave. Aren't you?#$e#I hope you're pleased with the work I did.\""
+        "BnC-ImmersiveMultiFarm_FourAcresCave/m 25000/t 600 1200/BnC-ImmersiveMultiFarm_CaveUnclaimed BnC-ImmersiveMultiFarm_FourAcresCave": "continue/132 5/farmer 132 7 2 Demetrius 132 9 0/pause 1500/speak Demetrius \"Hi @! I have some good news for you. A few days ago I made a breakthrough in my research on the local environment.$h#$b#You know that empty cave here on Acres Farm, over in the cliffs?#$b#I'd like to set it up to attract some local species. That way I can observe them in a more controlled environment. And you can harvest whatever products they produce.#$b#I can either set up the cave to attract mushrooms or fruit bats. The bats will sometimes leave fruit for you to collect.\"/BnC-ImmersiveMultiFarm_Cave BnC-ImmersiveMultiFarm_FourAcresCave/speak Demetrius \"Alright! I'll go set it up for you right now! It shouldn't take any time at all.$h#$b#Thanks for letting me do this.\"/end dialogue Demetrius \"I'm excited to see what happens with that cave. Aren't you?#$e#I hope you're pleased with the work I did.\""
       },
       "When": { "FarmType": "BnC-ImmersiveMultiFarm" }
     },
@@ -207,7 +211,7 @@
       "Entries": {
         "BnC-ImmersiveMultiFarm_PuffinBeach": {
           "DisplayName": "Puffin Beach Farm",
-          "DefaultArrivalTile": { "X": 104, "Y": 20 },
+          "DefaultArrivalTile": { "X": 106, "Y": 10 },
           "CanPlantHere": true,
           "ExcludeFromNpcPathfinding": true,
           "CreateOnLoad": { "MapPath": "Maps/BnC-ImmersiveMultiFarm_PuffinBeach", "AlwaysActive": true },
@@ -271,11 +275,11 @@
       "Entries": {
         "BnC-ImmersiveMultiFarm_BeachRemastered": {
           "DisplayName": "Beach Farm",
-          "DefaultArrivalTile": { "X": 47, "Y": 73 },
+          "DefaultArrivalTile": { "X": 91, "Y": 7 },
           "CanPlantHere": true,
           "ExcludeFromNpcPathfinding": true,
           "CreateOnLoad": { "MapPath": "Maps/BnC-ImmersiveMultiFarm_BeachRemastered", "AlwaysActive": true },
-          "CustomFields": { "BnC-ExtraFarmland/Farmland": "true", "BnC-ImmersiveMultiFarm/StartingCabin": "45 65 5" }
+          "CustomFields": { "BnC-ExtraFarmland/Farmland": "true", "BnC-ImmersiveMultiFarm/StartingCabin": "77 15 5" }
         },
         "BnC-ImmersiveMultiFarm_BeachRemasteredCave": {
           "DisplayName": "Beach Cave",
@@ -361,28 +365,28 @@
           "Id": "BnC-ImmersiveMultiFarm_WildHaven",
           "DisplayName": "Wild Haven Farm",
           "TargetLocation": "BnC-ImmersiveMultiFarm_WildHaven",
-          "TargetTile": { "X": 112, "Y": 13 },
+          "TargetTile": { "X": 100, "Y": 6 },
           "TargetDirection": "down"
         },
         "BnC-ImmersiveMultiFarm_FourAcres": {
           "Id": "BnC-ImmersiveMultiFarm_FourAcres",
-          "DisplayName": "Four Acres Farm",
+          "DisplayName": "Acres Farm",
           "TargetLocation": "BnC-ImmersiveMultiFarm_FourAcres",
-          "TargetTile": { "X": 178, "Y": 16 },
+          "TargetTile": { "X": 186, "Y": 3 },
           "TargetDirection": "down"
         },
         "BnC-ImmersiveMultiFarm_PuffinBeach": {
           "Id": "BnC-ImmersiveMultiFarm_PuffinBeach",
           "DisplayName": "Puffin Beach Farm",
           "TargetLocation": "BnC-ImmersiveMultiFarm_PuffinBeach",
-          "TargetTile": { "X": 104, "Y": 20 },
+          "TargetTile": { "X": 106, "Y": 10 },
           "TargetDirection": "down"
         },
         "BnC-ImmersiveMultiFarm_BeachRemastered": {
           "Id": "BnC-ImmersiveMultiFarm_BeachRemastered",
           "DisplayName": "Beach Farm",
           "TargetLocation": "BnC-ImmersiveMultiFarm_BeachRemastered",
-          "TargetTile": { "X": 47, "Y": 73 },
+          "TargetTile": { "X": 91, "Y": 7 },
           "TargetDirection": "down"
         }
       },
@@ -433,7 +437,7 @@
     *********/
     // The game's farm cave made a little larger (15x20), with a pad per farm: red to Four Corners Farm, purple to Wild
     // Haven, dark green to Grampleton Fields (the top-right spot of its warp hub, by the north-east minecart), orange to
-    // Four Acres, blue to Puffin Beach, yellow to Beach Farm Remastered. The exit leads back out of IF2R's minecart tunnel.
+    // Acres, blue to Puffin Beach, yellow to Beach Farm Remastered. The exit leads back out of IF2R's minecart tunnel.
     {
       "Action": "Load",
       "Target": "Maps/BnC-ImmersiveMultiFarm_WarpCave",
@@ -471,6 +475,47 @@
       "Target": "Maps/Custom_GrampletonFields",
       "FromFile": "assets/Grampleton_WarpGrid.tbin",
       "PatchMode": "Overlay",
+      "Priority": "Late",
+      "When": { "HasMod": "flashshifter.GrampletonFields" }
+    },
+    // The warp grid patch also has the rabbit statue by the cliff east of the hub: Warp Totem: Farm drops you just
+    // below it. Its inner fences go (the railway fence stays); MapTools works out which ("Grampleton_FenceRemovals.json").
+    {
+      "Action": "EditMap",
+      "Target": "Maps/Custom_GrampletonFields",
+      "MapProperties": { "WarpTotemEntry": "155 42" },
+      "MapTiles": [
+              { "Position": { "X": 162, "Y": 32 }, "Layer": "Buildings", "Remove": true },
+              { "Position": { "X": 162, "Y": 31 }, "Layer": "Front", "Remove": true },
+              { "Position": { "X": 163, "Y": 32 }, "Layer": "Buildings", "Remove": true },
+              { "Position": { "X": 163, "Y": 31 }, "Layer": "Front", "Remove": true },
+              { "Position": { "X": 167, "Y": 32 }, "Layer": "Buildings", "Remove": true },
+              { "Position": { "X": 167, "Y": 31 }, "Layer": "Front", "Remove": true },
+              { "Position": { "X": 168, "Y": 32 }, "Layer": "Buildings", "Remove": true },
+              { "Position": { "X": 168, "Y": 31 }, "Layer": "Front", "Remove": true },
+              { "Position": { "X": 169, "Y": 32 }, "Layer": "Buildings", "Remove": true },
+              { "Position": { "X": 169, "Y": 31 }, "Layer": "Front", "Remove": true },
+              { "Position": { "X": 162, "Y": 39 }, "Layer": "Buildings", "Remove": true },
+              { "Position": { "X": 162, "Y": 38 }, "Layer": "Front", "Remove": true },
+              { "Position": { "X": 163, "Y": 39 }, "Layer": "Buildings", "Remove": true },
+              { "Position": { "X": 163, "Y": 38 }, "Layer": "Front", "Remove": true },
+              { "Position": { "X": 167, "Y": 39 }, "Layer": "Buildings", "Remove": true },
+              { "Position": { "X": 167, "Y": 38 }, "Layer": "Front", "Remove": true },
+              { "Position": { "X": 168, "Y": 39 }, "Layer": "Buildings", "Remove": true },
+              { "Position": { "X": 168, "Y": 38 }, "Layer": "Front", "Remove": true },
+              { "Position": { "X": 157, "Y": 137 }, "Layer": "Buildings", "Remove": true },
+              { "Position": { "X": 157, "Y": 136 }, "Layer": "AlwaysFront", "Remove": true },
+              { "Position": { "X": 158, "Y": 137 }, "Layer": "Buildings", "Remove": true },
+              { "Position": { "X": 158, "Y": 136 }, "Layer": "AlwaysFront", "Remove": true },
+              { "Position": { "X": 159, "Y": 137 }, "Layer": "Buildings", "Remove": true },
+              { "Position": { "X": 159, "Y": 136 }, "Layer": "AlwaysFront", "Remove": true },
+              { "Position": { "X": 163, "Y": 137 }, "Layer": "Buildings", "Remove": true },
+              { "Position": { "X": 163, "Y": 136 }, "Layer": "AlwaysFront", "Remove": true },
+              { "Position": { "X": 164, "Y": 137 }, "Layer": "Buildings", "Remove": true },
+              { "Position": { "X": 164, "Y": 136 }, "Layer": "AlwaysFront", "Remove": true },
+              { "Position": { "X": 165, "Y": 137 }, "Layer": "Buildings", "Remove": true },
+              { "Position": { "X": 165, "Y": 136 }, "Layer": "AlwaysFront", "Remove": true }
+      ],
       "Priority": "Late",
       "When": { "HasMod": "flashshifter.GrampletonFields" }
     },
