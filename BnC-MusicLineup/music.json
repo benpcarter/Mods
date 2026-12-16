@@ -1,17 +1,32 @@
 {
   // Your songs. Put the files in the "music" folder next to this file, then add one entry per song below.
-  // Leave out any filter you don't need: a missing filter means "any".
+  // Leave out any filter you don't need: a missing filter means "any". Every song is also on the mini jukebox.
   // See HOW-TO.md for every option. After editing, type  music_reload  in the SMAPI window (or restart the game).
   "Songs": [
-    // Example (copy it, remove the // at the start of each line, and change the file name):
-    // {
-    //   "File": "my-spring-song.ogg",            // file in the music folder
-    //   "Mode": "Lineup",                        // Lineup = joins the daily song rotation. Theme = plays whenever you're in one of the Locations
-    //   "Seasons": [ "spring", "summer" ],       // spring, summer, fall, winter
-    //   "Locations": [ "Farm", "Town" ],         // internal names: type  music_list  in SMAPI to see where you are
-    //   "Weather": [ "Sun", "Wind" ],            // Sun, Rain, Storm, Snow, Wind, GreenRain
-    //   "From": 600,                              // game time, 600 = 6am, 1300 = 1pm
-    //   "To": 1700
-    // }
+    // Day-song rotation: each joins the game's own songs for its season.
+    { "File": "HM64/hm64-spring.ogg", "Name": "HM64: Spring", "Seasons": [ "spring" ] },
+    { "File": "HM64/hm64-summer.ogg", "Name": "HM64: Summer", "Seasons": [ "summer" ] },
+    { "File": "HM64/hm64-fall.ogg", "Name": "HM64: Fall", "Seasons": [ "fall" ] },
+    { "File": "HM64/hm64-winter.ogg", "Name": "HM64: Winter", "Seasons": [ "winter" ] },
+
+    // Saloon: takes turns with Gus's usual music, one per day, from 5pm.
+    { "File": "HM64/hm64-the-bar.ogg", "Name": "HM64: The Bar", "Mode": "Theme", "Locations": [ "Saloon" ], "From": 1700, "TakeTurns": true },
+
+    // Jukebox only for now. To use one somewhere, change "JukeboxOnly" to "Lineup" or "Theme" and add filters (see HOW-TO.md).
+    { "File": "HM64/hm64-church.ogg", "Name": "HM64: Church", "Mode": "JukeboxOnly" },
+    { "File": "HM64/hm64-dancing.ogg", "Name": "HM64: Dancing", "Mode": "JukeboxOnly" },
+    { "File": "HM64/hm64-dog-races.ogg", "Name": "HM64: Dog Races", "Mode": "JukeboxOnly" },
+    { "File": "HM64/hm64-enchanted-spring.ogg", "Name": "HM64: Enchanted Spring", "Mode": "JukeboxOnly" },
+    { "File": "HM64/hm64-ending.ogg", "Name": "HM64: Ending", "Mode": "JukeboxOnly" },
+    { "File": "HM64/hm64-festival.ogg", "Name": "HM64: Festival", "Mode": "JukeboxOnly" },
+    { "File": "HM64/hm64-firefly-festival.ogg", "Name": "HM64: Firefly Festival", "Mode": "JukeboxOnly" },
+    { "File": "HM64/hm64-horse-races.ogg", "Name": "HM64: Horse Races", "Mode": "JukeboxOnly" },
+    { "File": "HM64/hm64-mountains.ogg", "Name": "HM64: Mountains", "Mode": "JukeboxOnly" },
+    { "File": "HM64/hm64-new-animal.ogg", "Name": "HM64: New Animal", "Mode": "JukeboxOnly" },
+    { "File": "HM64/hm64-opening.ogg", "Name": "HM64: Opening", "Mode": "JukeboxOnly" },
+    { "File": "HM64/hm64-sports-festival.ogg", "Name": "HM64: Sports Festival", "Mode": "JukeboxOnly" },
+    { "File": "HM64/hm64-title-screen.ogg", "Name": "HM64: Title Screen", "Mode": "JukeboxOnly" },
+    { "File": "HM64/hm64-village.ogg", "Name": "HM64: Village", "Mode": "JukeboxOnly" },
+    { "File": "HM64/hm64-wedding.ogg", "Name": "HM64: Wedding", "Mode": "JukeboxOnly" }
   ]
 }

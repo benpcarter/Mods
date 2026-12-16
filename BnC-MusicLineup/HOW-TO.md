@@ -4,7 +4,7 @@
 2. Open `music.json` and add one entry per song (copy the example).
 3. Type `music_reload` in the SMAPI window, or restart the game. A brand-new song file sometimes needs a full restart.
 
-## The two modes
+## The modes
 
 - **Lineup** (default): your song joins the game's day-song rotation. The game plays one day song per sunny day,
   cycling through every song that fits. Spring normally has 3 songs, so adding one song to spring makes it 4, and yours
@@ -12,13 +12,22 @@
   and stop when it gets dark. They play once and then stop, like the game's own.
 - **Theme**: your song plays whenever you're in one of its `Locations` (and its other filters fit), and it loops,
   like the Saloon's music. It wins over that place's normal music. `Locations` is required.
+  Add `"TakeTurns": true` to have it take turns with the place's own music instead, one per day
+  (2 songs = every other day; every Theme with TakeTurns in the same place joins the turns).
+- **JukeboxOnly**: not played anywhere on its own, only from the jukebox. Good for songs you haven't assigned yet.
+
+Every song is also on the mini jukebox (and Gus's jukebox) unless you add `"Jukebox": false`.
+`"Name"` sets the title shown on the jukebox.
 
 ## Filters (leave any out to mean "any")
 
 | Field | Example | Meaning |
 |---|---|---|
 | `File` | `"rainy-day.ogg"` | File in the music folder (required) |
-| `Mode` | `"Lineup"` or `"Theme"` | See above |
+| `Mode` | `"Lineup"`, `"Theme"` or `"JukeboxOnly"` | See above |
+| `Name` | `"HM64: Spring"` | Title on the jukebox. Defaults to the Id |
+| `Jukebox` | `false` | Keep this song off the jukebox |
+| `TakeTurns` | `true` | Theme only: share the days with the place's own music |
 | `Seasons` | `["spring", "fall"]` | spring, summer, fall, winter |
 | `Locations` | `["Farm", "Town"]` | Internal place names. Stand there and type `music_list` to see the name |
 | `Weather` | `["Sun", "Wind"]` | Sun, Rain, Storm, Snow, Wind, GreenRain |
@@ -39,7 +48,8 @@ To have music in the rain, use a Theme with `"Weather": ["Rain", "Storm"]`.
   { "File": "morning-coffee.ogg", "Seasons": ["spring", "summer"], "From": 600, "To": 1100 },
   { "File": "winter-walk.ogg", "Seasons": ["winter"], "Weather": ["Snow"] },
   { "File": "rainy-farm.ogg", "Mode": "Theme", "Locations": ["Farm"], "Weather": ["Rain", "Storm"] },
-  { "File": "beach-vibes.ogg", "Mode": "Theme", "Locations": ["Beach"], "Seasons": ["summer"] }
+  { "File": "beach-vibes.ogg", "Mode": "Theme", "Locations": ["Beach"], "Seasons": ["summer"] },
+  { "File": "HM64/hm64-the-bar.ogg", "Mode": "Theme", "Locations": ["Saloon"], "From": 1700, "TakeTurns": true }
 ]
 ```
 
@@ -54,4 +64,5 @@ Put a comma between entries, and none after the last one.
 ## Good to know
 
 - Music is per player. Chels only hears your songs if the same files and music.json are in her Mods folder too.
+- Files can be in subfolders of `music`, e.g. `"File": "HM64/hm64-village.ogg"`.
 - Tip for .ogg files: 44.1 kHz stereo, around 128-192 kbps, keeps files small. Audacity can export .ogg.

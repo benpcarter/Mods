@@ -1,7 +1,7 @@
 {
   "Name": "BnC-No Homo",
   "Author": "BnC",
-  "Version": "1.6.0",
+  "Version": "1.6.2",
   "Description": "Family-friendly tweaks: fixes they/them for Krobus, Victor, Martin, Nyx, Apples and Morgan (Morgan is a boy, Apples a girl), rewrites Morgan's 4-heart identity scene, and stops same-gender dating, proposals and flower dance invites. Everyone says Yoba, not god, and no swearing (hell \u2192 Hades, damn \u2192 dern). Text swaps are in assets/replacements.json; options in config.json. Scarlett (SVE) has a mom and a dad: Hannah and Trevor, whose noses follow Seasonal Cute Characters SVE's NoNose setting.",
   "UniqueID": "BnC-NoHomo",
   "EntryDll": "BnC-NoHomo.dll",

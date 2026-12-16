@@ -274,7 +274,7 @@
       "Target": "Data/Locations",
       "Entries": {
         "BnC-ImmersiveMultiFarm_BeachRemastered": {
-          "DisplayName": "Beach Farm",
+          "DisplayName": "Penguin Beach Farm",
           "DefaultArrivalTile": { "X": 91, "Y": 7 },
           "CanPlantHere": true,
           "ExcludeFromNpcPathfinding": true,
@@ -282,7 +282,7 @@
           "CustomFields": { "BnC-ExtraFarmland/Farmland": "true", "BnC-ImmersiveMultiFarm/StartingCabin": "77 15 5" }
         },
         "BnC-ImmersiveMultiFarm_BeachRemasteredCave": {
-          "DisplayName": "Beach Cave",
+          "DisplayName": "Penguin Beach Cave",
           "DefaultArrivalTile": { "X": 8, "Y": 11 },
           "ExcludeFromNpcPathfinding": true,
           "CreateOnLoad": { "MapPath": "Maps/BnC-ImmersiveMultiFarm_BeachRemasteredCave" }
@@ -321,12 +321,12 @@
         }
       }
     },
-    // Beach Farm Remastered's ocean ambience (its own option, on in your settings): ocean sounds instead of music in fair weather.
+    // The beach farms play the usual music, and ocean sounds on rainy days (Ben, 2026-12-16).
     {
       "Action": "EditMap",
-      "Target": "Maps/BnC-ImmersiveMultiFarm_BeachRemastered",
+      "Target": "Maps/BnC-ImmersiveMultiFarm_BeachRemastered, Maps/BnC-ImmersiveMultiFarm_PuffinBeach",
       "MapProperties": { "Music": "ocean" },
-      "When": { "Weather": "Sun, Wind, Festival, Snow, Wedding" }
+      "When": { "Weather": "Rain, Storm, GreenRain" }
     },
 
     // To add another farm: give its Data/Locations entry a starting cabin spot so "spread out" cabins use it (the
@@ -384,7 +384,7 @@
         },
         "BnC-ImmersiveMultiFarm_BeachRemastered": {
           "Id": "BnC-ImmersiveMultiFarm_BeachRemastered",
-          "DisplayName": "Beach Farm",
+          "DisplayName": "Penguin Beach Farm",
           "TargetLocation": "BnC-ImmersiveMultiFarm_BeachRemastered",
           "TargetTile": { "X": 91, "Y": 7 },
           "TargetDirection": "down"

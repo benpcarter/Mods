@@ -1,8 +1,8 @@
 {
   "Name": "BnC-Music Lineup",
   "Author": "BnC",
-  "Version": "1.0.0",
-  "Description": "Adds your own .ogg songs to the game's music. 'Lineup' songs join the daily song rotation; 'Theme' songs play in chosen places. Pick season, place, weather and time in music.json.",
+  "Version": "1.1.0",
+  "Description": "Adds your own .ogg songs to the game's music. 'Lineup' songs join the daily song rotation; 'Theme' songs play in chosen places. Pick season, place, weather and time in music.json. All songs can be picked on the jukebox.",
   "UniqueID": "BnC-MusicLineup",
   "EntryDll": "BnC-MusicLineup.dll",
   "MinimumApiVersion": "4.0.0"
