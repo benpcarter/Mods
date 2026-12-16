@@ -1,0 +1,8 @@
+{
+  "Enabled": true,
+  "ToggleKey": "F7",
+  "ShowSpecialOrders": true,
+  "KeepFullRows": true,
+  "ExtraOffsetY": 0,
+  "MaxRowWidth": 420
+}

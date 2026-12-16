@@ -3,6 +3,9 @@
   "BlockSameGenderMarriage": true,
   "BlockSameGenderFlowerDance": true,
   "KelAlwaysMale": true,
+  "SayYobaNotGod": true,
+  "CleanSwearWords": true,
+  "ScarlettHasMomAndDad": true,
   "SetGenders": {
     "Morgan": "Male",
     "Apples": "Female"

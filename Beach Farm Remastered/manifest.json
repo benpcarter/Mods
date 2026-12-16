@@ -1,0 +1,12 @@
+{
+	"Name": "Beach Farm Remastered",
+	"Author": "Pluviophist",
+	"Version": "3.2",
+	"Description": "A remastered version of the beach farm.",
+	"UniqueID": "Pluviophist.BeachFarmRemastered",
+	"UpdateKeys": [ "Nexus:44831" ],
+	"ContentPackFor":
+		{
+			"UniqueID": "Pathoschild.ContentPatcher"
+		}
+}

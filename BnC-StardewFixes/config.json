@@ -1,4 +1,5 @@
 {
   "KeepStatueBlessings": true,
-  "RandomHairByGender": true
+  "RandomHairByGender": true,
+  "FixBetterShippingAttachments": true
 }
