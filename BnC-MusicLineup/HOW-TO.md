@@ -25,7 +25,7 @@ Every song is also on the mini jukebox (and Gus's jukebox) unless you add `"Juke
 |---|---|---|
 | `File` | `"rainy-day.ogg"` | File in the music folder (required) |
 | `Mode` | `"Lineup"`, `"Theme"` or `"JukeboxOnly"` | See above |
-| `Name` | `"HM64: Spring"` | Title on the jukebox. Defaults to the Id |
+| `Name` | `"My Spring Song"` | Title on the jukebox. Defaults to the Id |
 | `Jukebox` | `false` | Keep this song off the jukebox |
 | `TakeTurns` | `true` | Theme only: share the days with the place's own music |
 | `Seasons` | `["spring", "fall"]` | spring, summer, fall, winter |
@@ -49,7 +49,7 @@ To have music in the rain, use a Theme with `"Weather": ["Rain", "Storm"]`.
   { "File": "winter-walk.ogg", "Seasons": ["winter"], "Weather": ["Snow"] },
   { "File": "rainy-farm.ogg", "Mode": "Theme", "Locations": ["Farm"], "Weather": ["Rain", "Storm"] },
   { "File": "beach-vibes.ogg", "Mode": "Theme", "Locations": ["Beach"], "Seasons": ["summer"] },
-  { "File": "HM64/hm64-the-bar.ogg", "Mode": "Theme", "Locations": ["Saloon"], "From": 1700, "TakeTurns": true }
+  { "File": "saloon-night.ogg", "Mode": "Theme", "Locations": ["Saloon"], "From": 1700, "TakeTurns": true }
 ]
 ```
 
@@ -64,5 +64,5 @@ Put a comma between entries, and none after the last one.
 ## Good to know
 
 - Music is per player. Chels only hears your songs if the same files and music.json are in her Mods folder too.
-- Files can be in subfolders of `music`, e.g. `"File": "HM64/hm64-village.ogg"`.
+- Files can be in subfolders of `music`, e.g. `"File": "Album/village.ogg"`.
 - Tip for .ogg files: 44.1 kHz stereo, around 128-192 kbps, keeps files small. Audacity can export .ogg.
