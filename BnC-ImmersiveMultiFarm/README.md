@@ -9,19 +9,16 @@ A new farm type, **Immersive Multi Farm** (menu icon "IMF", first page of the fa
                      |
                 Four Corners --- the farm (IF2R)
                      |
-  Puffin Beach --- Acres
-       |
-  Beach Farm Remastered
+                   Acres          Beach Farm Remastered (by pad and minecart)
 ```
   Four Corners = Aimon's Mega Four Corners Farm, Wild Haven = Skell's Wild Haven Farm with all its fences off (no
-  bundles; its crystal teleports later), Acres (Four Acres) and Beach Farm Remastered = their Clean versions, Puffin
-  Beach = Puffin Beach Farm (its two earthy sheets shipped here). In game they're "Four Corners Farm", "Wild Haven
-  Farm", "Acres Farm", "Puffin Beach Farm" and "Penguin Beach Farm" (Beach Farm Remastered).
-  - Walking links: Wild Haven's south exit - Four Corners' north; Four Corners' south - Acres' north; Puffin Beach's
-    south - Beach Farm Remastered's north. The farm - Four Corners and Puffin Beach - Acres come later; other exits
-    are blocked.
-  - From Ben's marked-up screenshots (2026-12-15): each map's pad sits beside its own minecart (Puffin Beach gets a
-    mine tunnel with a cart); the rabbit statue marks where Warp Totem: Farm lands (`WarpTotemEntry`, also on the
+  bundles; its crystal teleports later), Acres (Four Acres) and Beach Farm Remastered = their Clean versions. In game
+  they're "Four Corners Farm", "Wild Haven Farm", "Acres Farm" and "Penguin Beach Farm" (Beach Farm Remastered).
+  Puffin Beach Farm was removed (2026-12-18), along with the Puffin Beach Farm mod; Penguin Beach's yellow pad took
+  its place in the warp cave.
+  - Walking links: Wild Haven's south exit - Four Corners' north; Four Corners' south - Acres' north. The farm - Four
+    Corners comes later; other exits (Penguin Beach's north one included) are blocked.
+  - From Ben's marked-up screenshots (2026-12-15): each map's pad sits beside its own minecart; the rabbit statue marks where Warp Totem: Farm lands (`WarpTotemEntry`, also on the
     farm's Grampleton hub); Acres gets a stone bridge over the river below its cave; Beach Farm Remastered's starting
     cabin is at 77,15. Grandpa shrines are gone, and so are all fences inside the extra farms (MapTools keeps a fence only
     if removing it would open the map edge or a big area; Wild Haven loses all of them). The farm (IF2R) keeps its own
@@ -31,25 +28,24 @@ A new farm type, **Immersive Multi Farm** (menu icon "IMF", first page of the fa
     pad out on that farm. Wild Haven: its teleport crystals are gone (the main one by the minecart for good), the
     other six are white pads. Acres: five (north stairs, north-west tunnel, the west field, at 33,60 above its little bridge, moved up right 2026-12-17; above the east beach; the south-west field below the trees), its
     two teleporting signposts and two extra minecarts gone, and a stone bridge north-south over the river
-    below its cave. Puffin Beach: its pad moved east, two (north path, south exit). Penguin Beach: three (north-west
+    below its cave. Penguin Beach: three (north-west
     gate, the west signpost's spot, south-east point). On the farm, the second white pad moved a tile left. Pads on
     dirt, sand, stone or a cave floor use Ben's own pad drawing (PadArt/pad_bare_white_template.png, its white
     turned each pad's colour); pads on grass keep the leafy edge.
   - Clutter gone (2026-12-17): Acres' hay bales, water troughs, baskets and barrels (and the shovel, plank and two
-    blue flower clumps by the west field); Penguin Beach's barrels. Puffin Beach's cliff-top grass from its extra sheet
-    (dark squares with yellow dots) is plain grass now.
+    blue flower clumps by the west field); Penguin Beach's barrels.
   - Water: these maps' water tiles didn't block walking (the game only blocks water marked so); every farm's water
     is blocked now, except stepping stones, bridges (and any water the map floors with wood, like Acres' little plank
     foot bridges) and the swimming spots (water reached from a pool entrance,
-    like the beach farms' sea and Acres' sauna ponds). That swimming water is for swimmers: walking or riding you
+    like Penguin Beach's sea and Acres' sauna ponds). That swimming water is for swimmers: walking or riding you
     can't step into it (go in by the pool entrance, like the end of Penguin Beach's dock), and swimming you stay in it
     until you climb out at an entrance. The lightest blue water (shallows) is for wading anywhere, on foot or
-    horseback: the beach farms' shore, Penguin Beach's channel south over the sandbars, Acres' beach. The darker two
+    horseback: Penguin Beach's shore and its channel south over the sandbars, Acres' beach. The darker two
     blues are for swimming only. The map edges are blocked except the exits.
-  - The beach farms play the usual music, with ocean sounds on rainy days.
-  - The tall painted flowers on the beach farms can be cut like small bushes (scythe, weapon or axe; fiber), and stay
+  - Penguin Beach plays the usual music, with ocean sounds on rainy days.
+  - The tall painted flowers on Penguin Beach can be cut like small bushes (scythe, weapon or axe; fiber), and stay
     cut. Painted bushes and trees on all five farms become real ones (Destroyable Bushes Companion, Real Trees).
-  - Each farm's cave door leads to a farm cave of its own (Wild Haven also keeps its grotto). The two beach farms fish and forage like Pelican Beach, with far less
+  - Each farm's cave door leads to a farm cave of its own (Wild Haven also keeps its grotto). Penguin Beach fishes and forages like Pelican Beach, with far less
   trash (casts that bring up trash are recast up to 3 times; crab pot junk 5%).
 
 Getting around: IF2R's minecart tunnel on the farm leads into the **warp cave**, with a pad per farm; the minecarts;
@@ -72,10 +68,10 @@ always together). Testing aids are in the separate `BnC-TestingToggler` mod.
 - Integrated Minecarts' "custom farm map" cart (your config: 112,50) is undone on this farm type.
 
 ## The warp cave
-- The game's farm cave made a little larger (15x20), with a pad per farm as Ben described them (2026-12-15): red to
-  Four Corners (7,9); purple 2 squares above (7,6) to Wild Haven; dark green 3 squares right (11,9) to Grampleton
-  Fields; orange 2 squares below (7,12) to Four Acres; blue 2 left of orange (4,12) to Puffin Beach; yellow 2 below
-  blue (4,15) to Beach Farm Remastered.
+- The game's farm cave made a little larger (15x20), with a pad per farm as Ben described them (2026-12-15): blue to
+  Four Corners (7,9; red until 2026-12-18); purple 2 squares above (7,6) to Wild Haven; dark green 3 squares right
+  (11,9) to Grampleton Fields; orange 2 squares below (7,12) to Four Acres; yellow 2 left of orange (4,12) to Beach
+  Farm Remastered (where Puffin Beach's blue pad was). Four Corners' own pad is blue too.
 
 ## Four Corners Farm (Aimon's map)
 - Aimon's shrine removed: the notch in the cliff is filled from the natural wall beside it.
@@ -129,7 +125,7 @@ Starting cabins (the new-game "Cabins" choice) are this mod's:
 - Farmhands start their first day outside their cabin door, so the cabin can be moved.
 
 ## Still to do
-- Walking links the farm - Four Corners and Puffin Beach - Acres. Uses for the six white pads in the warp cave.
+- Walking link the farm - Four Corners. Uses for the six white pads in the warp cave.
 - Wild Haven's benches: none found in the map (only bushes, rocks, crystals); Ben to point them out.
 
 ## Files
