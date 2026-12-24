@@ -1,14 +1,14 @@
 {
-  "MaxMoney": true,
-  "MaterialsChest": true,
+  "MaxMoney": false,
+  "MaterialsChest": false,
   "SiloKit": false,
-  "MultipleBuilds": true,
-  "FastBuilds": true,
-  "FullEnergy": true,
-  "AlwaysSunny": true,
-  "UnlockMinecarts": true,
-  "StableAndHorse": true,
-  "SiloEachFarm": true,
+  "MultipleBuilds": false,
+  "FastBuilds": false,
+  "FullEnergy": false,
+  "AlwaysSunny": false,
+  "UnlockMinecarts": false,
+  "StableAndHorse": false,
+  "SiloEachFarm": false,
   "StarterFurniture": false,
-  "ClearImmersiveMultiFarm": true
+  "ClearImmersiveMultiFarm": false
 }

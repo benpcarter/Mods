@@ -378,7 +378,9 @@
           "DisplayName": "Warp Cave",
           "DefaultArrivalTile": { "X": 11, "Y": 16 },
           "ExcludeFromNpcPathfinding": true,
-          "CreateOnLoad": { "MapPath": "Maps/BnC-ImmersiveMultiFarm_WarpCave" }
+          // Always active, like the farms: otherwise a farmhand's game has to ask the host for the cave on every
+          // trip, and she's invisible and can't move until the answer comes (Chels got stuck there).
+          "CreateOnLoad": { "MapPath": "Maps/BnC-ImmersiveMultiFarm_WarpCave", "AlwaysActive": true }
         }
       }
     },

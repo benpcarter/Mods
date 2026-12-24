@@ -34,6 +34,13 @@ A new farm type, **Immersive Multi Farm** (menu icon "IMF", first page of the fa
     turned each pad's colour); pads on grass keep the leafy edge.
   - Clutter gone (2026-12-17): Acres' hay bales, water troughs, baskets and barrels (and the shovel, plank and two
     blue flower clumps by the west field); Penguin Beach's barrels.
+  - Ledges (2026-12-22): cliff rims that sat on the Front layer (drawn over you, not solid) and relied on fences, troughs
+    or bushes are solid now and drawn under you, like the game's own (MapTools `SolidLedges`). Acres' last visible
+    signpost (78,33) is gone.
+  - The warp cave is always active, like the farms, so a farmhand's game doesn't have to ask the host for it on every
+    trip. If you're ever invisible or can't move there for 1.5 seconds, the code part lets you go and logs why. Pads
+    work at once; only the press that brought you, while still held, is ignored.
+  - Horses don't swim: riding, pool entrances do nothing and you stay out of the deep water.
   - Water: these maps' water tiles didn't block walking (the game only blocks water marked so); every farm's water
     is blocked now, except stepping stones, bridges (and any water the map floors with wood, like Acres' little plank
     foot bridges) and the swimming spots (water reached from a pool entrance,

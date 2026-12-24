@@ -1,7 +1,7 @@
 ﻿{
   "Name": "BnC-Immersive Multi Farm (code)",
   "Author": "BnC",
-  "Version": "0.11.4",
+  "Version": "0.12.0",
   "Description": "Code part of Immersive Multi Farm: the extra farms (Four Corners, Wild Haven, Acres, Beach Farm Remastered) run as farms of their own (weeds and stones, forage, fish, night monsters), timing of what they cost, each farm's cave (Demetrius asks the first player who lives on that farm), and your horse following you through warp pads. Only active on the Immersive Multi Farm farm type.",
   "UniqueID": "BnC-ImmersiveMultiFarmCode",
   "EntryDll": "BnC-ImmersiveMultiFarmCode.dll",
