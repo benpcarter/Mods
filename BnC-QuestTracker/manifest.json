@@ -1,8 +1,8 @@
 {
   "Name": "BnC-Quest Tracker",
   "Author": "BnC",
-  "Version": "1.0.0",
-  "Description": "Keeps the game's little quest progress pop-up (like 2/5 Salmonberries) on screen: one row per quest or special order with a count, stacked down the right side below the clock, buffs and UI Info Suite icons, until the quest is finished. F7 hides or shows it.",
+  "Version": "1.1.0",
+  "Description": "Keeps your journal on screen: one row per active quest or special order, with its count if it has one (like Salmonberry 2/5), stacked down the right side below the clock, buffs and UI Info Suite icons, until it is finished. F7 hides or shows it.",
   "UniqueID": "BnC-QuestTracker",
   "EntryDll": "BnC-QuestTracker.dll",
   "MinimumApiVersion": "4.0.0",
