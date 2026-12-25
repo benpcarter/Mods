@@ -2,6 +2,8 @@
   "Enabled": true,
   "ToggleKey": "F7",
   "ShowSpecialOrders": true,
+  "ShowUncountedQuests": true,
+  "MaxRows": 10,
   "KeepFullRows": true,
   "ExtraOffsetY": 0,
   "MaxRowWidth": 420

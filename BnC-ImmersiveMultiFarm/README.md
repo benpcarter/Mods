@@ -85,7 +85,7 @@ always together). Testing aids are in the separate `BnC-TestingToggler` mod.
 - A mine entrance (with a working lantern) at the top of the tunnel ring holds the "Four Corners Farm" minecart.
 - Blue pad in the middle of the tunnel ring (in line with Aimon's pads either side), to the warp cave. Aimon's own tunnel pads work within Four Corners Farm.
 - Aimon's cave door leads to a second farm cave; Demetrius asks about it (mushrooms or fruit bats).
-- A farm of its own, always active, so it's in Robin's build menu and its crops and animals update while no one is
+- A farm of its own, always active, so it's in Robin's build menu (only on this farm type) and its crops and animals update while no one is
   there. Its silos and hay are its own. Weeds/stones, the Four Corners forage, fish and artifact spots, and night
   monsters come from the code part; crows, grass spreading and lightning from Extra Farmland.
 

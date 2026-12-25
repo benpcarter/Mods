@@ -1,7 +1,7 @@
 ﻿{
   "Name": "BnC-Immersive Multi Farm",
   "Author": "BnC",
-  "Version": "0.10.1",
+  "Version": "0.10.2",
   "Description": "A new farm type: Immersive Farm 2 Remastered as the farm, plus Four Corners, Wild Haven, Acres and Beach Farm Remastered (Penguin Beach) as farms of their own. A warp cave through IF2R's minecart tunnel links them all and Grampleton Fields; Grampleton gets a warp grid. Map part; needs its code part (the folder beside it).",
   "UniqueID": "BnC-ImmersiveMultiFarm",
   "ContentPackFor": {
